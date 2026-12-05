@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T06:35:07+00:00",
+  "generatedAt": "2026-12-05T14:54:50+00:00",
   "companies": [
     {
       "id": "amazon-eu-student-internship",
@@ -7,7 +7,7 @@
       "url": "https://amazon.jobs/content/en/career-programs/university-ops/eu-students-internship",
       "source": "generic:api",
       "status": "ok",
-      "lastCheckedAt": "2026-12-04T06:31:13+00:00",
+      "lastCheckedAt": "2026-12-05T14:51:21+00:00",
       "totalOpen": 8,
       "knownIds": [
         "h:6bf3e3530a2823ea",
@@ -117,14 +117,7 @@
           "firstSeen": "2026-12-03"
         }
       ],
-      "newItems": [
-        {
-          "id": "h:6bf3e3530a2823ea",
-          "title": "Operations & Logistics Internship Abruzzo - Talent Pool",
-          "url": "https://amazon.jobs/content/en/career-programs/university-ops/eu-students-internship",
-          "firstSeen": "2026-12-04"
-        }
-      ]
+      "newItems": []
     },
     {
       "id": "netflix",
@@ -132,7 +125,7 @@
       "url": "https://explore.jobs.netflix.net/careers?pid=790316851901&Teams=Engineering&Teams=Data%20%26%20Insights&Teams=Engineering%20Operations&Region=emea&domain=netflix.com&sort_by=relevance",
       "source": "generic:dom",
       "status": "ok",
-      "lastCheckedAt": "2026-12-04T06:31:21+00:00",
+      "lastCheckedAt": "2026-12-05T14:51:27+00:00",
       "totalOpen": 1,
       "knownIds": [
         "h:0e13c273942b7fd2"
@@ -153,7 +146,7 @@
       "url": "https://www.google.com/about/careers/applications/jobs/results?distance=50&target_level=INTERN_AND_APPRENTICE&degree=BACHELORS&degree=PURSUING_DEGREE&employment_type=FULL_TIME&employment_type=TEMPORARY&employment_type=PART_TIME&employment_type=INTERN&company=GFiber&company=Verily%20Life%20Sciences&company=Wing&company=Waymo&company=X&company=Fitbit&company=Google&company=YouTube&location=Germany&location=Netherlands&location=Switzerland&location=United%20Kingdom",
       "source": "generic:dom",
       "status": "ok",
-      "lastCheckedAt": "2026-12-04T06:31:28+00:00",
+      "lastCheckedAt": "2026-12-05T14:51:33+00:00",
       "totalOpen": 4,
       "knownIds": [
         "h:c5c859e47a7bff7a",
@@ -192,7 +185,7 @@
       "url": "https://jobs.uber.com/en/jobs/?radius=50&team=University",
       "source": "generic:static",
       "status": "ok",
-      "lastCheckedAt": "2026-12-04T06:31:33+00:00",
+      "lastCheckedAt": "2026-12-05T14:51:38+00:00",
       "totalOpen": 0,
       "knownIds": [],
       "openItems": [],
@@ -205,7 +198,7 @@
       "url": "https://www.metacareers.com/jobsearch/?offices[0]=Europe%20%26%20Middle%20East&roles[0]=Internship&teams[0]=University%20Grad%20-%20Business&teams[1]=University%20Grad%20-%20Engineering%2C%20Tech%20%26%20Design&teams[2]=University%20Grad%20-%20PhD%20%26%20Postdoc",
       "source": "generic:dom",
       "status": "ok",
-      "lastCheckedAt": "2026-12-04T06:31:38+00:00",
+      "lastCheckedAt": "2026-12-05T14:51:43+00:00",
       "totalOpen": 5,
       "knownIds": [
         "h:e2248e2166ed0617",
@@ -250,50 +243,31 @@
       "url": "https://careers.adobe.com/us/en/search-results?qkexperienceLevel=University%20Intern",
       "source": "generic:dom",
       "status": "ok",
-      "lastCheckedAt": "2026-12-04T06:31:44+00:00",
-      "totalOpen": 19,
+      "lastCheckedAt": "2026-12-05T14:51:49+00:00",
+      "totalOpen": 20,
       "knownIds": [
-        "h:be491433645b79db",
-        "h:76541bd4819035a0",
-        "h:7da25dbdc860acd3",
-        "h:531303b3d4387b3a",
         "h:766ce36209b0116f",
         "h:2f34c8f126e3c74b",
         "h:9478c5b02ab5632e",
         "h:94d0f611997e2117",
-        "h:6d9704cfe2648286",
-        "h:a03c6c8dfd7f2a6b",
         "h:9eecb3843ba436b0",
         "h:2d3f41ef89865618",
-        "h:d9424a3802073b96",
-        "h:36b83c859ec56a0b",
-        "h:777f730723540f05",
-        "h:41696c0bac43f0e8",
+        "h:1e377e790c8a8c09",
+        "h:a1af7d4c6b80a132",
         "h:c4b28e326dbbb72a",
         "h:dccf816433baacd7",
-        "h:7df7fad2dc50252b"
+        "h:be491433645b79db",
+        "h:76541bd4819035a0",
+        "h:1e4b083479900709",
+        "h:e3636b4c48346a86",
+        "h:27321d31ec2bc9b7",
+        "h:5cdcbcc0e38b97c7",
+        "h:4afb13546d88bbba",
+        "h:750b9531f8962e4d",
+        "h:1fa0a0765b899374",
+        "h:50da18730bf67fb7"
       ],
       "openItems": [
-        {
-          "id": "h:be491433645b79db",
-          "title": "2027 Intern - Security Engineer",
-          "url": "https://careers.adobe.com/us/en/job/R173001/2027-Intern-Security-Engineer"
-        },
-        {
-          "id": "h:76541bd4819035a0",
-          "title": "Apply Now 2027 Intern - Security Engineer",
-          "url": "https://careers.adobe.com/us/en/apply?jobSeqNo=ADOBUSR173000EXTERNALENUS"
-        },
-        {
-          "id": "h:7da25dbdc860acd3",
-          "title": "2027 Intern - Brand Creative",
-          "url": "https://careers.adobe.com/us/en/job/R173411/2027-Intern-Brand-Creative"
-        },
-        {
-          "id": "h:531303b3d4387b3a",
-          "title": "Apply Now 2027 Intern - Brand Creative",
-          "url": "https://careers.adobe.com/us/en/apply?jobSeqNo=ADOBUSR173411EXTERNALENUS"
-        },
         {
           "id": "h:766ce36209b0116f",
           "title": "2027 Intern - Machine Learning Engineer",
@@ -315,16 +289,6 @@
           "url": "https://careers.adobe.com/us/en/apply?jobSeqNo=ADOBUSR171869EXTERNALENUS"
         },
         {
-          "id": "h:6d9704cfe2648286",
-          "title": "2027 MBA Intern – Product Manager",
-          "url": "https://careers.adobe.com/us/en/job/R172261/2027-MBA-Intern-Product-Manager"
-        },
-        {
-          "id": "h:a03c6c8dfd7f2a6b",
-          "title": "Apply Now 2027 MBA Intern – Product Manager",
-          "url": "https://careers.adobe.com/us/en/apply?jobSeqNo=ADOBUSR172261EXTERNALENUS"
-        },
-        {
           "id": "h:9eecb3843ba436b0",
           "title": "2027 MBA Intern - Corporate Strategy",
           "url": "https://careers.adobe.com/us/en/job/R172471/2027-MBA-Intern-Corporate-Strategy"
@@ -335,24 +299,14 @@
           "url": "https://careers.adobe.com/us/en/apply?jobSeqNo=ADOBUSR172471EXTERNALENUS"
         },
         {
-          "id": "h:d9424a3802073b96",
-          "title": "2027 MBA Intern – Product Marketing Manager",
-          "url": "https://careers.adobe.com/us/en/job/R172262/2027-MBA-Intern-Product-Marketing-Manager"
+          "id": "h:1e377e790c8a8c09",
+          "title": "2027 MBA Intern - Corporate Development",
+          "url": "https://careers.adobe.com/us/en/job/R172745/2027-MBA-Intern-Corporate-Development"
         },
         {
-          "id": "h:36b83c859ec56a0b",
-          "title": "Apply Now 2027 MBA Intern – Product Marketing Manager",
-          "url": "https://careers.adobe.com/us/en/apply?jobSeqNo=ADOBUSR172262EXTERNALENUS"
-        },
-        {
-          "id": "h:777f730723540f05",
-          "title": "2027 Intern - Research PhD Intern",
-          "url": "https://careers.adobe.com/us/en/job/R173016/2027-Intern-Research-PhD-Intern"
-        },
-        {
-          "id": "h:41696c0bac43f0e8",
-          "title": "Apply Now 2027 Intern - Research PhD Intern",
-          "url": "https://careers.adobe.com/us/en/apply?jobSeqNo=ADOBUSR173016EXTERNALENUS"
+          "id": "h:a1af7d4c6b80a132",
+          "title": "Apply Now 2027 MBA Intern - Corporate Development",
+          "url": "https://careers.adobe.com/us/en/apply?jobSeqNo=ADOBUSR172745EXTERNALENUS"
         },
         {
           "id": "h:c4b28e326dbbb72a",
@@ -365,12 +319,117 @@
           "url": "https://careers.adobe.com/us/en/apply?jobSeqNo=ADOBUSR172922EXTERNALENUS"
         },
         {
-          "id": "h:7df7fad2dc50252b",
+          "id": "h:be491433645b79db",
           "title": "2027 Intern - Security Engineer",
-          "url": "https://careers.adobe.com/us/en/job/R173000/2027-Intern-Security-Engineer"
+          "url": "https://careers.adobe.com/us/en/job/R173001/2027-Intern-Security-Engineer"
+        },
+        {
+          "id": "h:76541bd4819035a0",
+          "title": "Apply Now 2027 Intern - Security Engineer",
+          "url": "https://careers.adobe.com/us/en/apply?jobSeqNo=ADOBUSR173001EXTERNALENUS"
+        },
+        {
+          "id": "h:1e4b083479900709",
+          "title": "Werkstudent / Working student Sales",
+          "url": "https://careers.adobe.com/us/en/job/R172250/Werkstudent-Working-student-Sales"
+        },
+        {
+          "id": "h:e3636b4c48346a86",
+          "title": "Apply Now Werkstudent / Working student Sales",
+          "url": "https://careers.adobe.com/us/en/apply?jobSeqNo=ADOBUSR172250EXTERNALENUS"
+        },
+        {
+          "id": "h:27321d31ec2bc9b7",
+          "title": "2027 Intern - FP&A Finance & Reporting",
+          "url": "https://careers.adobe.com/us/en/job/R173005/2027-Intern-FP-A-Finance-Reporting"
+        },
+        {
+          "id": "h:5cdcbcc0e38b97c7",
+          "title": "Apply Now 2027 Intern - FP&A Finance & Reporting",
+          "url": "https://careers.adobe.com/us/en/apply?jobSeqNo=ADOBUSR173005EXTERNALENUS"
+        },
+        {
+          "id": "h:4afb13546d88bbba",
+          "title": "2027 Intern - Solutions Consulting",
+          "url": "https://careers.adobe.com/us/en/job/R173322/2027-Intern-Solutions-Consulting"
+        },
+        {
+          "id": "h:750b9531f8962e4d",
+          "title": "Apply Now 2027 Intern - Solutions Consulting",
+          "url": "https://careers.adobe.com/us/en/apply?jobSeqNo=ADOBUSR173322EXTERNALENUS"
+        },
+        {
+          "id": "h:1fa0a0765b899374",
+          "title": "2027 Intern - Emerging Technology & Innovation",
+          "url": "https://careers.adobe.com/us/en/job/R172997/2027-Intern-Emerging-Technology-Innovation"
+        },
+        {
+          "id": "h:50da18730bf67fb7",
+          "title": "Apply Now 2027 Intern - Emerging Technology & Innovation",
+          "url": "https://careers.adobe.com/us/en/apply?jobSeqNo=ADOBUSR172997EXTERNALENUS"
         }
       ],
       "recentItems": [
+        {
+          "id": "h:1e377e790c8a8c09",
+          "title": "2027 MBA Intern - Corporate Development",
+          "url": "https://careers.adobe.com/us/en/job/R172745/2027-MBA-Intern-Corporate-Development",
+          "firstSeen": "2026-12-05"
+        },
+        {
+          "id": "h:a1af7d4c6b80a132",
+          "title": "Apply Now 2027 MBA Intern - Corporate Development",
+          "url": "https://careers.adobe.com/us/en/apply?jobSeqNo=ADOBUSR172745EXTERNALENUS",
+          "firstSeen": "2026-12-05"
+        },
+        {
+          "id": "h:1e4b083479900709",
+          "title": "Werkstudent / Working student Sales",
+          "url": "https://careers.adobe.com/us/en/job/R172250/Werkstudent-Working-student-Sales",
+          "firstSeen": "2026-12-05"
+        },
+        {
+          "id": "h:e3636b4c48346a86",
+          "title": "Apply Now Werkstudent / Working student Sales",
+          "url": "https://careers.adobe.com/us/en/apply?jobSeqNo=ADOBUSR172250EXTERNALENUS",
+          "firstSeen": "2026-12-05"
+        },
+        {
+          "id": "h:27321d31ec2bc9b7",
+          "title": "2027 Intern - FP&A Finance & Reporting",
+          "url": "https://careers.adobe.com/us/en/job/R173005/2027-Intern-FP-A-Finance-Reporting",
+          "firstSeen": "2026-12-05"
+        },
+        {
+          "id": "h:5cdcbcc0e38b97c7",
+          "title": "Apply Now 2027 Intern - FP&A Finance & Reporting",
+          "url": "https://careers.adobe.com/us/en/apply?jobSeqNo=ADOBUSR173005EXTERNALENUS",
+          "firstSeen": "2026-12-05"
+        },
+        {
+          "id": "h:4afb13546d88bbba",
+          "title": "2027 Intern - Solutions Consulting",
+          "url": "https://careers.adobe.com/us/en/job/R173322/2027-Intern-Solutions-Consulting",
+          "firstSeen": "2026-12-05"
+        },
+        {
+          "id": "h:750b9531f8962e4d",
+          "title": "Apply Now 2027 Intern - Solutions Consulting",
+          "url": "https://careers.adobe.com/us/en/apply?jobSeqNo=ADOBUSR173322EXTERNALENUS",
+          "firstSeen": "2026-12-05"
+        },
+        {
+          "id": "h:1fa0a0765b899374",
+          "title": "2027 Intern - Emerging Technology & Innovation",
+          "url": "https://careers.adobe.com/us/en/job/R172997/2027-Intern-Emerging-Technology-Innovation",
+          "firstSeen": "2026-12-05"
+        },
+        {
+          "id": "h:50da18730bf67fb7",
+          "title": "Apply Now 2027 Intern - Emerging Technology & Innovation",
+          "url": "https://careers.adobe.com/us/en/apply?jobSeqNo=ADOBUSR172997EXTERNALENUS",
+          "firstSeen": "2026-12-05"
+        },
         {
           "id": "h:7da25dbdc860acd3",
           "title": "2027 Intern - Brand Creative",
@@ -400,18 +459,6 @@
           "title": "Apply Now 2027 Intern - Security Engineer",
           "url": "https://careers.adobe.com/us/en/apply?jobSeqNo=ADOBUSR173001EXTERNALENUS",
           "firstSeen": "2026-12-03"
-        },
-        {
-          "id": "h:1e377e790c8a8c09",
-          "title": "2027 MBA Intern - Corporate Development",
-          "url": "https://careers.adobe.com/us/en/job/R172745/2027-MBA-Intern-Corporate-Development",
-          "firstSeen": "2026-11-30"
-        },
-        {
-          "id": "h:a1af7d4c6b80a132",
-          "title": "Apply Now 2027 MBA Intern - Corporate Development",
-          "url": "https://careers.adobe.com/us/en/apply?jobSeqNo=ADOBUSR172745EXTERNALENUS",
-          "firstSeen": "2026-11-30"
         },
         {
           "id": "h:c4b28e326dbbb72a",
@@ -512,22 +559,64 @@
       ],
       "newItems": [
         {
-          "id": "h:7da25dbdc860acd3",
-          "title": "2027 Intern - Brand Creative",
-          "url": "https://careers.adobe.com/us/en/job/R173411/2027-Intern-Brand-Creative",
-          "firstSeen": "2026-12-04"
+          "id": "h:1e377e790c8a8c09",
+          "title": "2027 MBA Intern - Corporate Development",
+          "url": "https://careers.adobe.com/us/en/job/R172745/2027-MBA-Intern-Corporate-Development",
+          "firstSeen": "2026-12-05"
         },
         {
-          "id": "h:531303b3d4387b3a",
-          "title": "Apply Now 2027 Intern - Brand Creative",
-          "url": "https://careers.adobe.com/us/en/apply?jobSeqNo=ADOBUSR173411EXTERNALENUS",
-          "firstSeen": "2026-12-04"
+          "id": "h:a1af7d4c6b80a132",
+          "title": "Apply Now 2027 MBA Intern - Corporate Development",
+          "url": "https://careers.adobe.com/us/en/apply?jobSeqNo=ADOBUSR172745EXTERNALENUS",
+          "firstSeen": "2026-12-05"
         },
         {
-          "id": "h:7df7fad2dc50252b",
-          "title": "2027 Intern - Security Engineer",
-          "url": "https://careers.adobe.com/us/en/job/R173000/2027-Intern-Security-Engineer",
-          "firstSeen": "2026-12-04"
+          "id": "h:1e4b083479900709",
+          "title": "Werkstudent / Working student Sales",
+          "url": "https://careers.adobe.com/us/en/job/R172250/Werkstudent-Working-student-Sales",
+          "firstSeen": "2026-12-05"
+        },
+        {
+          "id": "h:e3636b4c48346a86",
+          "title": "Apply Now Werkstudent / Working student Sales",
+          "url": "https://careers.adobe.com/us/en/apply?jobSeqNo=ADOBUSR172250EXTERNALENUS",
+          "firstSeen": "2026-12-05"
+        },
+        {
+          "id": "h:27321d31ec2bc9b7",
+          "title": "2027 Intern - FP&A Finance & Reporting",
+          "url": "https://careers.adobe.com/us/en/job/R173005/2027-Intern-FP-A-Finance-Reporting",
+          "firstSeen": "2026-12-05"
+        },
+        {
+          "id": "h:5cdcbcc0e38b97c7",
+          "title": "Apply Now 2027 Intern - FP&A Finance & Reporting",
+          "url": "https://careers.adobe.com/us/en/apply?jobSeqNo=ADOBUSR173005EXTERNALENUS",
+          "firstSeen": "2026-12-05"
+        },
+        {
+          "id": "h:4afb13546d88bbba",
+          "title": "2027 Intern - Solutions Consulting",
+          "url": "https://careers.adobe.com/us/en/job/R173322/2027-Intern-Solutions-Consulting",
+          "firstSeen": "2026-12-05"
+        },
+        {
+          "id": "h:750b9531f8962e4d",
+          "title": "Apply Now 2027 Intern - Solutions Consulting",
+          "url": "https://careers.adobe.com/us/en/apply?jobSeqNo=ADOBUSR173322EXTERNALENUS",
+          "firstSeen": "2026-12-05"
+        },
+        {
+          "id": "h:1fa0a0765b899374",
+          "title": "2027 Intern - Emerging Technology & Innovation",
+          "url": "https://careers.adobe.com/us/en/job/R172997/2027-Intern-Emerging-Technology-Innovation",
+          "firstSeen": "2026-12-05"
+        },
+        {
+          "id": "h:50da18730bf67fb7",
+          "title": "Apply Now 2027 Intern - Emerging Technology & Innovation",
+          "url": "https://careers.adobe.com/us/en/apply?jobSeqNo=ADOBUSR172997EXTERNALENUS",
+          "firstSeen": "2026-12-05"
         }
       ]
     },
@@ -537,7 +626,7 @@
       "url": "https://jobs.apple.com/en-in/search?location=germany-DEU+london-metro-LOND&team=internships-STDNT-INTRN",
       "source": "generic:dom",
       "status": "ok",
-      "lastCheckedAt": "2026-12-04T06:31:52+00:00",
+      "lastCheckedAt": "2026-12-05T14:51:56+00:00",
       "totalOpen": 10,
       "knownIds": [
         "h:bcf5c355aa95d980",
@@ -612,7 +701,7 @@
       "url": "https://apply.careers.microsoft.com/careers?start=0&location=Amsterdam%2C++NH%2C++Netherlands&sort_by=distance&filter_distance=160&filter_include_remote=1&filter_profession=software+engineering&filter_seniority=Intern%2CEntry",
       "source": "generic:dom",
       "status": "ok",
-      "lastCheckedAt": "2026-12-04T06:31:58+00:00",
+      "lastCheckedAt": "2026-12-05T14:52:02+00:00",
       "totalOpen": 3,
       "knownIds": [
         "h:ea853d25a46e462b",
@@ -645,8 +734,8 @@
       "url": "https://openai.com/careers/search/?l=fca11f90-4dac-47b6-80e0-752cfeab792b%2C66f001f7-02bf-4419-ac0a-07aba9b32751%2C59a05e6d-6083-4712-a7a5-6388236e88c7%2C2accdeab-a029-418f-b635-f185078fe222%2C6afc3ffa-a7f3-4b49-8f12-74cc8460db3d",
       "source": "ashby:openai",
       "status": "ok",
-      "lastCheckedAt": "2026-12-04T06:32:05+00:00",
-      "totalOpen": 885,
+      "lastCheckedAt": "2026-12-05T14:52:08+00:00",
+      "totalOpen": 884,
       "knownIds": [
         "ashby:8fb1615c-34bf-47c4-a1d1-b7b2f836bbd3",
         "ashby:240d459b-696d-43eb-8497-fab3e56ecd9b",
@@ -664,7 +753,6 @@
         "ashby:0322d6d8-6588-4209-a304-83e768063a25",
         "ashby:991948b7-0305-4125-bb9a-625f5bc24189",
         "ashby:f4e8a433-ae96-44ac-a7f9-97070335395f",
-        "ashby:f01b7084-a68d-4e30-ace9-6b5e6d90c517",
         "ashby:7809102e-e82a-4678-bf7c-221de8acc0d6",
         "ashby:a58add97-1968-4d5c-b504-ab62bea12df3",
         "ashby:d4780eac-03ad-4dae-861f-99af22b4287e",
@@ -716,6 +804,7 @@
         "ashby:1a979fd4-1bce-484e-a416-aed2810677a6",
         "ashby:cb9280db-df39-4c88-b411-5fdf149a6e52",
         "ashby:9747412d-a23d-48ba-bddd-ad1247c360f5",
+        "ashby:cc51d660-e03a-498f-bd45-44525ba3dffa",
         "ashby:e9bea775-7eb6-438a-ab96-27d5f941e69d",
         "ashby:2b5e8e15-7952-4170-a927-2ad68e318ed6",
         "ashby:21bfde35-ffec-42d2-a2c6-8a03dad789d5",
@@ -968,6 +1057,7 @@
         "ashby:10c7fcdc-1f07-41e3-8e37-4d930898a648",
         "ashby:e99105f1-0a15-4f25-9538-60312568f835",
         "ashby:ee6b7ece-ffcb-4546-8b4c-ef755ec21c14",
+        "ashby:0a1722e3-493a-459d-841f-523ae46ef33e",
         "ashby:13ade8a3-701f-4449-85f7-62319ce0f3ec",
         "ashby:70aaaafa-fe2f-4409-9a72-c0faf50d7d01",
         "ashby:0f58ac8e-6dd2-400d-9c34-29c62b7804b5",
@@ -1022,7 +1112,6 @@
         "ashby:a80e213f-c592-4337-a410-e5bf94f4e40d",
         "ashby:48993416-b5f5-4c3f-b7c8-b8ca7c2395e0",
         "ashby:6d1d835d-5882-4191-b78e-fd04a4c05f11",
-        "ashby:83ac3381-99c0-46a0-897c-abcd8699b466",
         "ashby:3a05c5d7-fdd9-4e0e-823a-2ae08b59958b",
         "ashby:daabc150-f22c-421e-b30d-1a50fb4cede3",
         "ashby:67c67c36-e710-4f21-bd9c-759eb72cfabf",
@@ -1133,6 +1222,7 @@
         "ashby:144b12f3-5821-4727-a266-b5ed9ff46fd2",
         "ashby:2348230a-295f-434d-9b16-653e01ddbd0b",
         "ashby:e42305bf-2266-4dff-82ad-42be7ddac495",
+        "ashby:646bf721-c634-4863-ae3c-35e56701d9e0",
         "ashby:bc059a72-8ff3-4a80-a499-5b82ccca1f05",
         "ashby:c364b3ea-4f31-4a1a-b419-6765e131dd07",
         "ashby:2ffdcfea-7a7c-46a1-a3d7-e9a2c598258b",
@@ -1144,7 +1234,6 @@
         "ashby:8f8e9acf-37e7-4085-9ab4-f794c186331a",
         "ashby:356c5dca-472d-458e-826e-51d923e93eaa",
         "ashby:d4cd5172-d4bc-4f9e-956e-c6bcaef1c355",
-        "ashby:ac442f1f-c0d2-4608-a155-bfc89190e01c",
         "ashby:4aa1dcbf-166a-4538-ae4e-08cf39c7ff23",
         "ashby:b3fcdad3-abcb-4612-8fd9-a69e17210f0f",
         "ashby:0681fa01-76c2-47da-9ebd-b4677521e049",
@@ -1211,7 +1300,6 @@
         "ashby:30c99158-616b-4c48-ac01-c46300116c64",
         "ashby:c4008fa3-45f2-4487-b967-ef6c274b28ea",
         "ashby:8ddb799f-f0c7-4df8-9665-5016a1f39da3",
-        "ashby:6e9ac42a-c42a-46e0-98fe-ba00c9cb5455",
         "ashby:2bdd1b8b-2883-40fb-b006-583959ad4c5f",
         "ashby:848c5e55-422c-4797-add4-22e0e6511a47",
         "ashby:96475a30-5aa1-4c56-802d-fe8a54c9cbd9",
@@ -1219,6 +1307,7 @@
         "ashby:31df540f-4062-46e8-918f-b747a90c7052",
         "ashby:d039c0ef-ab36-4d40-bc5e-5c70295b2eb7",
         "ashby:ca424ad4-4b8e-472a-acb3-b9822bc704b5",
+        "ashby:8842f4d5-dabb-4b15-a339-36ab13a6db11",
         "ashby:30a1d941-f12c-4589-a7a0-dad116b9aa33",
         "ashby:dbe79b89-e593-44b3-8aec-c667f7134445",
         "ashby:8ad567c5-70ca-46bf-85ae-eb5bbc8a2a39",
@@ -1239,7 +1328,6 @@
         "ashby:6224a72e-16cc-49c2-8b8c-b87b001e6c61",
         "ashby:eb112d35-cd7e-45a4-8633-5d7ade298a39",
         "ashby:112e34f2-45da-4a08-adf4-cc29398938df",
-        "ashby:f42d2e1e-8c2d-47cf-bd29-4b459c06ae1a",
         "ashby:ff2490f4-84db-4c2e-b41f-8247e5613601",
         "ashby:068c4492-1e07-4d51-9ab0-ec2727b7fc51",
         "ashby:5f094405-1b54-419b-88b2-df1d7eb16af0",
@@ -1323,7 +1411,6 @@
         "ashby:8a5a2dc0-adeb-40e3-a669-daa385dff393",
         "ashby:5f1b5dc5-8b89-4df0-8b34-e381ea976a68",
         "ashby:e49133e6-4030-4295-b393-1725aa410344",
-        "ashby:66453891-c75a-41c9-a7de-d0c67f23db4e",
         "ashby:df242b29-6a84-4968-8d57-cbeec20dee67",
         "ashby:c2016d32-1994-471d-8900-1b49259c647c",
         "ashby:f430a2e7-78a8-40bc-8501-b7ff191ecad6",
@@ -1369,10 +1456,8 @@
         "ashby:e74851c0-6832-4c3f-8623-c67022336dbb",
         "ashby:f23e6564-d8a4-403c-87ac-5c77c810bf3d",
         "ashby:b8ee8378-63a1-4741-a07f-647ece282dea",
-        "ashby:e25b1543-679a-4577-ad37-6205c529d759",
         "ashby:9a57d693-24ad-4457-a408-50617551ea5e",
         "ashby:edfaa3d2-3434-4e51-af74-3945d63ad871",
-        "ashby:8a98771d-c657-42cc-9542-6acae8fa9839",
         "ashby:27f0dba0-bbb0-42e3-ae58-e6bf516924cb",
         "ashby:c8f41c4f-427b-4dee-a89f-6599126d0bad",
         "ashby:c355b400-c2e7-4297-a842-1024d10b2aa3",
@@ -1436,7 +1521,6 @@
         "ashby:f26bd8f0-5440-46bd-b6c0-8b7465f8e6dc",
         "ashby:78822bd3-039e-4eb6-8957-75bc86e6c341",
         "ashby:1dcee8e6-4543-4d01-bc0e-a230bd54b263",
-        "ashby:62032f94-87e8-45b8-968c-db9b8893e907",
         "ashby:aa22d0b6-38e9-4853-aff6-bc891ccc9747",
         "ashby:77a73c98-cdc9-4cc2-9cf8-ec49ef952856",
         "ashby:1af2996f-046c-466f-bf35-4b13da116af4",
@@ -1461,7 +1545,6 @@
         "ashby:919b3666-14c2-4c70-b28c-7a49fedc418e",
         "ashby:ebe31cd6-0b6a-4214-b3c1-7dd7074753d6",
         "ashby:ecb1119c-0439-4b8d-938b-851b3ed84a02",
-        "ashby:34d31401-4bf5-4c2b-9759-4e6dc51c9fd8",
         "ashby:d22b6934-3bdc-459f-b801-87195d79be8a",
         "ashby:0cbc1196-37ee-4c41-b02b-12653309a8f7",
         "ashby:eecf56df-1a74-4497-a8cd-ea3890d4155a",
@@ -1480,7 +1563,6 @@
         "ashby:e1823ba3-a94c-410f-b064-217a1d71c866",
         "ashby:f9818cd7-66b3-4d68-a354-868ea1ce976e",
         "ashby:f3f3ba4c-cc37-44fe-a8b1-5aa4553c3092",
-        "ashby:9d54a8e7-295c-4827-b1f4-aaeb5abb5476",
         "ashby:bb1f0e3f-71fa-4697-ae52-93dfc4713de6",
         "ashby:66421a9a-d7be-4a42-84a2-4aea105a45ee",
         "ashby:9276dc8b-8c26-4d06-83ec-5804252d193c",
@@ -1503,20 +1585,21 @@
         "ashby:7f925a0c-c808-40ab-8daf-bbd5ea2aae2b",
         "ashby:a49dc6f5-752e-4c4b-9e48-1e73d6981220",
         "ashby:f8220ab7-4a34-44bd-8bcb-b080bde9532c",
+        "ashby:cac51f7d-d5d8-482b-96c0-beb3aabf5ff5",
         "ashby:3c273445-0166-4d79-9a09-355629b43cc5",
         "ashby:e0bc98d6-a079-4821-89a2-0dedd9a6082d",
+        "ashby:d6870f09-938d-4fc8-bdbe-7f557b3c659c",
         "ashby:53479b67-0159-4012-88b9-b91d2fdad505",
         "ashby:3e3389b0-c723-4500-b154-f329fee00e74",
         "ashby:87f5a624-fc66-4bc0-91f5-9cc51acc7829",
         "ashby:5d258f2f-6031-477d-b49c-aabd9e4ca443",
-        "ashby:ec3a6550-7e29-46e7-abb8-0c326f39cc2b",
         "ashby:77cb72c4-04ad-448e-bc1f-836c314f13e8",
-        "ashby:320f6132-7a72-425e-8045-4fd59f99f31c",
         "ashby:bb214940-46ad-4441-9d8d-d8df894a6c49",
         "ashby:6af8c527-2ac7-4a17-8f4b-e8450eae2a85",
         "ashby:d624c7f1-5ad7-4e3b-941e-f9a4f81fb695",
         "ashby:e3f811af-474c-45dd-8563-ba9877e78046",
         "ashby:ab2b7921-1b08-432b-a04b-f6cdc03803ad",
+        "ashby:a89e4102-f422-4388-99b7-fcb04e5faa14",
         "ashby:00fdad34-20a7-4e8c-9471-afba29ebcbc4",
         "ashby:316dc9f8-5b89-435e-8208-0c0c42281901",
         "ashby:1c0ae0f8-2d2f-4a1d-8934-2925601e5015",
@@ -1524,6 +1607,8 @@
         "ashby:bf1a20b9-f034-4c48-ae0b-f27139654ce0",
         "ashby:a6c45d7f-b4ea-40a9-9049-7e1cf5efaf0c",
         "ashby:6a0143d8-d21c-42c2-b6f2-ae52b5b1fbaa",
+        "ashby:d3a2e1c6-05b1-4fb7-a644-8f77067a3f2b",
+        "ashby:6c6f0e3b-56b1-4431-bb83-0f400772c730",
         "ashby:2c5a7784-5f89-44f8-bea1-8db56f585fad",
         "ashby:1f68b933-1b7f-46dd-9c55-6fe09f47fab7",
         "ashby:08ee6514-216d-48f6-bbcc-71952ed783b6",
@@ -1532,7 +1617,10 @@
         "ashby:51c0c25d-fa2b-409c-aca4-5589317d8b15",
         "ashby:984d1e7c-a35e-4707-9ac0-47d946513bb9",
         "ashby:445b8437-ce19-4344-8cd8-fafab39dda80",
-        "ashby:ee68d519-f91d-452e-b0fd-65b325299a72"
+        "ashby:ee68d519-f91d-452e-b0fd-65b325299a72",
+        "ashby:5fe183f5-e5cc-45e3-940f-b7ad4b207c18",
+        "ashby:b65bed61-32f9-470a-a857-51efc4c2cf40",
+        "ashby:01544f6d-d9df-4c89-8e82-3e096db4a48b"
       ],
       "openItems": [
         {
@@ -1614,11 +1702,6 @@
           "id": "ashby:f4e8a433-ae96-44ac-a7f9-97070335395f",
           "title": "Software Engineer, Youth Well-Being",
           "url": "https://jobs.ashbyhq.com/openai/f4e8a433-ae96-44ac-a7f9-97070335395f"
-        },
-        {
-          "id": "ashby:f01b7084-a68d-4e30-ace9-6b5e6d90c517",
-          "title": "Technical Threat Investigator, Threat Intel Engineering",
-          "url": "https://jobs.ashbyhq.com/openai/f01b7084-a68d-4e30-ace9-6b5e6d90c517"
         },
         {
           "id": "ashby:7809102e-e82a-4678-bf7c-221de8acc0d6",
@@ -1834,9 +1917,86 @@
           "id": "ashby:1d7f4747-54a3-4141-a39a-c6e7700e969b",
           "title": "Engineering Manager, Multimodal (API)",
           "url": "https://jobs.ashbyhq.com/openai/1d7f4747-54a3-4141-a39a-c6e7700e969b"
+        },
+        {
+          "id": "ashby:38ddaa2c-a490-427a-8457-0e92bf00138c",
+          "title": "ChatGPT Performance Engineer",
+          "url": "https://jobs.ashbyhq.com/openai/38ddaa2c-a490-427a-8457-0e92bf00138c"
         }
       ],
       "recentItems": [
+        {
+          "id": "ashby:cc51d660-e03a-498f-bd45-44525ba3dffa",
+          "title": "Software Engineer, Safety Data Flywheel",
+          "url": "https://jobs.ashbyhq.com/openai/cc51d660-e03a-498f-bd45-44525ba3dffa",
+          "firstSeen": "2026-12-05"
+        },
+        {
+          "id": "ashby:0a1722e3-493a-459d-841f-523ae46ef33e",
+          "title": "Account Director, Enterprise",
+          "url": "https://jobs.ashbyhq.com/openai/0a1722e3-493a-459d-841f-523ae46ef33e",
+          "firstSeen": "2026-12-05"
+        },
+        {
+          "id": "ashby:646bf721-c634-4863-ae3c-35e56701d9e0",
+          "title": "Sales Manager, Startups | UK&I",
+          "url": "https://jobs.ashbyhq.com/openai/646bf721-c634-4863-ae3c-35e56701d9e0",
+          "firstSeen": "2026-12-05"
+        },
+        {
+          "id": "ashby:8842f4d5-dabb-4b15-a339-36ab13a6db11",
+          "title": "Enablement Lead",
+          "url": "https://jobs.ashbyhq.com/openai/8842f4d5-dabb-4b15-a339-36ab13a6db11",
+          "firstSeen": "2026-12-05"
+        },
+        {
+          "id": "ashby:cac51f7d-d5d8-482b-96c0-beb3aabf5ff5",
+          "title": "Engineering Manager, AI for Law",
+          "url": "https://jobs.ashbyhq.com/openai/cac51f7d-d5d8-482b-96c0-beb3aabf5ff5",
+          "firstSeen": "2026-12-05"
+        },
+        {
+          "id": "ashby:d6870f09-938d-4fc8-bdbe-7f557b3c659c",
+          "title": "Product Manager, ChatGPT Sites",
+          "url": "https://jobs.ashbyhq.com/openai/d6870f09-938d-4fc8-bdbe-7f557b3c659c",
+          "firstSeen": "2026-12-05"
+        },
+        {
+          "id": "ashby:a89e4102-f422-4388-99b7-fcb04e5faa14",
+          "title": "Ecosystem Startups, Account Director",
+          "url": "https://jobs.ashbyhq.com/openai/a89e4102-f422-4388-99b7-fcb04e5faa14",
+          "firstSeen": "2026-12-05"
+        },
+        {
+          "id": "ashby:d3a2e1c6-05b1-4fb7-a644-8f77067a3f2b",
+          "title": "Data Scientist, Experimentation Partnerships",
+          "url": "https://jobs.ashbyhq.com/openai/d3a2e1c6-05b1-4fb7-a644-8f77067a3f2b",
+          "firstSeen": "2026-12-05"
+        },
+        {
+          "id": "ashby:6c6f0e3b-56b1-4431-bb83-0f400772c730",
+          "title": "M&A Recruiter, People",
+          "url": "https://jobs.ashbyhq.com/openai/6c6f0e3b-56b1-4431-bb83-0f400772c730",
+          "firstSeen": "2026-12-05"
+        },
+        {
+          "id": "ashby:5fe183f5-e5cc-45e3-940f-b7ad4b207c18",
+          "title": "Strategic Intelligence Analyst, Model Behavior and Alignment",
+          "url": "https://jobs.ashbyhq.com/openai/5fe183f5-e5cc-45e3-940f-b7ad4b207c18",
+          "firstSeen": "2026-12-05"
+        },
+        {
+          "id": "ashby:b65bed61-32f9-470a-a857-51efc4c2cf40",
+          "title": "Lead, Cash Planning & Strategic Operations",
+          "url": "https://jobs.ashbyhq.com/openai/b65bed61-32f9-470a-a857-51efc4c2cf40",
+          "firstSeen": "2026-12-05"
+        },
+        {
+          "id": "ashby:01544f6d-d9df-4c89-8e82-3e096db4a48b",
+          "title": "Strategic Intelligence Analyst, Weapons and Violent Activities",
+          "url": "https://jobs.ashbyhq.com/openai/01544f6d-d9df-4c89-8e82-3e096db4a48b",
+          "firstSeen": "2026-12-05"
+        },
         {
           "id": "ashby:98f65aa5-0f19-4942-9296-63382883dc55",
           "title": "Site Selection Lead",
@@ -2608,142 +2768,76 @@
       ],
       "newItems": [
         {
-          "id": "ashby:98f65aa5-0f19-4942-9296-63382883dc55",
-          "title": "Site Selection Lead",
-          "url": "https://jobs.ashbyhq.com/openai/98f65aa5-0f19-4942-9296-63382883dc55",
-          "firstSeen": "2026-12-04"
+          "id": "ashby:cc51d660-e03a-498f-bd45-44525ba3dffa",
+          "title": "Software Engineer, Safety Data Flywheel",
+          "url": "https://jobs.ashbyhq.com/openai/cc51d660-e03a-498f-bd45-44525ba3dffa",
+          "firstSeen": "2026-12-05"
         },
         {
-          "id": "ashby:a984559b-a1b7-49d3-9610-8f9b84fac656",
-          "title": "Applied Scientist, Life Sciences",
-          "url": "https://jobs.ashbyhq.com/openai/a984559b-a1b7-49d3-9610-8f9b84fac656",
-          "firstSeen": "2026-12-04"
+          "id": "ashby:0a1722e3-493a-459d-841f-523ae46ef33e",
+          "title": "Account Director, Enterprise",
+          "url": "https://jobs.ashbyhq.com/openai/0a1722e3-493a-459d-841f-523ae46ef33e",
+          "firstSeen": "2026-12-05"
         },
         {
-          "id": "ashby:fbf1b934-dd62-4fbc-b36e-aadf697572b8",
-          "title": "Program Manager, Technology Capital Builds",
-          "url": "https://jobs.ashbyhq.com/openai/fbf1b934-dd62-4fbc-b36e-aadf697572b8",
-          "firstSeen": "2026-12-04"
+          "id": "ashby:646bf721-c634-4863-ae3c-35e56701d9e0",
+          "title": "Sales Manager, Startups | UK&I",
+          "url": "https://jobs.ashbyhq.com/openai/646bf721-c634-4863-ae3c-35e56701d9e0",
+          "firstSeen": "2026-12-05"
         },
         {
-          "id": "ashby:2f98ffeb-de34-48c5-845b-dacd69827da6",
-          "title": "Creative Prototyper, Business Marketing",
-          "url": "https://jobs.ashbyhq.com/openai/2f98ffeb-de34-48c5-845b-dacd69827da6",
-          "firstSeen": "2026-12-04"
+          "id": "ashby:8842f4d5-dabb-4b15-a339-36ab13a6db11",
+          "title": "Enablement Lead",
+          "url": "https://jobs.ashbyhq.com/openai/8842f4d5-dabb-4b15-a339-36ab13a6db11",
+          "firstSeen": "2026-12-05"
         },
         {
-          "id": "ashby:3c273445-0166-4d79-9a09-355629b43cc5",
-          "title": "Program Manager, Critical Harm Operations - Toronto",
-          "url": "https://jobs.ashbyhq.com/openai/3c273445-0166-4d79-9a09-355629b43cc5",
-          "firstSeen": "2026-12-04"
+          "id": "ashby:cac51f7d-d5d8-482b-96c0-beb3aabf5ff5",
+          "title": "Engineering Manager, AI for Law",
+          "url": "https://jobs.ashbyhq.com/openai/cac51f7d-d5d8-482b-96c0-beb3aabf5ff5",
+          "firstSeen": "2026-12-05"
         },
         {
-          "id": "ashby:53479b67-0159-4012-88b9-b91d2fdad505",
-          "title": "Recruiting Coordinator",
-          "url": "https://jobs.ashbyhq.com/openai/53479b67-0159-4012-88b9-b91d2fdad505",
-          "firstSeen": "2026-12-04"
+          "id": "ashby:d6870f09-938d-4fc8-bdbe-7f557b3c659c",
+          "title": "Product Manager, ChatGPT Sites",
+          "url": "https://jobs.ashbyhq.com/openai/d6870f09-938d-4fc8-bdbe-7f557b3c659c",
+          "firstSeen": "2026-12-05"
         },
         {
-          "id": "ashby:5d258f2f-6031-477d-b49c-aabd9e4ca443",
-          "title": "Hardware Design Engineer, AI for Chip Design",
-          "url": "https://jobs.ashbyhq.com/openai/5d258f2f-6031-477d-b49c-aabd9e4ca443",
-          "firstSeen": "2026-12-04"
+          "id": "ashby:a89e4102-f422-4388-99b7-fcb04e5faa14",
+          "title": "Ecosystem Startups, Account Director",
+          "url": "https://jobs.ashbyhq.com/openai/a89e4102-f422-4388-99b7-fcb04e5faa14",
+          "firstSeen": "2026-12-05"
         },
         {
-          "id": "ashby:ec3a6550-7e29-46e7-abb8-0c326f39cc2b",
-          "title": "Partnerships Lead, Northern Europe",
-          "url": "https://jobs.ashbyhq.com/openai/ec3a6550-7e29-46e7-abb8-0c326f39cc2b",
-          "firstSeen": "2026-12-04"
+          "id": "ashby:d3a2e1c6-05b1-4fb7-a644-8f77067a3f2b",
+          "title": "Data Scientist, Experimentation Partnerships",
+          "url": "https://jobs.ashbyhq.com/openai/d3a2e1c6-05b1-4fb7-a644-8f77067a3f2b",
+          "firstSeen": "2026-12-05"
         },
         {
-          "id": "ashby:77cb72c4-04ad-448e-bc1f-836c314f13e8",
-          "title": "Quantitative Intelligence Analyst, Agentic Risks",
-          "url": "https://jobs.ashbyhq.com/openai/77cb72c4-04ad-448e-bc1f-836c314f13e8",
-          "firstSeen": "2026-12-04"
+          "id": "ashby:6c6f0e3b-56b1-4431-bb83-0f400772c730",
+          "title": "M&A Recruiter, People",
+          "url": "https://jobs.ashbyhq.com/openai/6c6f0e3b-56b1-4431-bb83-0f400772c730",
+          "firstSeen": "2026-12-05"
         },
         {
-          "id": "ashby:320f6132-7a72-425e-8045-4fd59f99f31c",
-          "title": "Partnerships Lead, Southern Europe",
-          "url": "https://jobs.ashbyhq.com/openai/320f6132-7a72-425e-8045-4fd59f99f31c",
-          "firstSeen": "2026-12-04"
+          "id": "ashby:5fe183f5-e5cc-45e3-940f-b7ad4b207c18",
+          "title": "Strategic Intelligence Analyst, Model Behavior and Alignment",
+          "url": "https://jobs.ashbyhq.com/openai/5fe183f5-e5cc-45e3-940f-b7ad4b207c18",
+          "firstSeen": "2026-12-05"
         },
         {
-          "id": "ashby:bb214940-46ad-4441-9d8d-d8df894a6c49",
-          "title": "Creative Strategy and Operations Manager",
-          "url": "https://jobs.ashbyhq.com/openai/bb214940-46ad-4441-9d8d-d8df894a6c49",
-          "firstSeen": "2026-12-04"
+          "id": "ashby:b65bed61-32f9-470a-a857-51efc4c2cf40",
+          "title": "Lead, Cash Planning & Strategic Operations",
+          "url": "https://jobs.ashbyhq.com/openai/b65bed61-32f9-470a-a857-51efc4c2cf40",
+          "firstSeen": "2026-12-05"
         },
         {
-          "id": "ashby:d624c7f1-5ad7-4e3b-941e-f9a4f81fb695",
-          "title": "Quantitative Intelligence Analyst, Child Safety",
-          "url": "https://jobs.ashbyhq.com/openai/d624c7f1-5ad7-4e3b-941e-f9a4f81fb695",
-          "firstSeen": "2026-12-04"
-        },
-        {
-          "id": "ashby:e3f811af-474c-45dd-8563-ba9877e78046",
-          "title": "Device Safety & Risk Operations Fraud Specialist - Toronto",
-          "url": "https://jobs.ashbyhq.com/openai/e3f811af-474c-45dd-8563-ba9877e78046",
-          "firstSeen": "2026-12-04"
-        },
-        {
-          "id": "ashby:ab2b7921-1b08-432b-a04b-f6cdc03803ad",
-          "title": "Value Engineering Lead, West",
-          "url": "https://jobs.ashbyhq.com/openai/ab2b7921-1b08-432b-a04b-f6cdc03803ad",
-          "firstSeen": "2026-12-04"
-        },
-        {
-          "id": "ashby:1c0ae0f8-2d2f-4a1d-8934-2925601e5015",
-          "title": "Risk Discovery Analyst, Agentic Risks",
-          "url": "https://jobs.ashbyhq.com/openai/1c0ae0f8-2d2f-4a1d-8934-2925601e5015",
-          "firstSeen": "2026-12-04"
-        },
-        {
-          "id": "ashby:bf1a20b9-f034-4c48-ae0b-f27139654ce0",
-          "title": "Executive Sourcer",
-          "url": "https://jobs.ashbyhq.com/openai/bf1a20b9-f034-4c48-ae0b-f27139654ce0",
-          "firstSeen": "2026-12-04"
-        },
-        {
-          "id": "ashby:2c5a7784-5f89-44f8-bea1-8db56f585fad",
-          "title": "Value Engineering Lead, East",
-          "url": "https://jobs.ashbyhq.com/openai/2c5a7784-5f89-44f8-bea1-8db56f585fad",
-          "firstSeen": "2026-12-04"
-        },
-        {
-          "id": "ashby:1f68b933-1b7f-46dd-9c55-6fe09f47fab7",
-          "title": "Recruiting Coordinator Lead",
-          "url": "https://jobs.ashbyhq.com/openai/1f68b933-1b7f-46dd-9c55-6fe09f47fab7",
-          "firstSeen": "2026-12-04"
-        },
-        {
-          "id": "ashby:08ee6514-216d-48f6-bbcc-71952ed783b6",
-          "title": "Risk & Fraud Analyst - Toronto",
-          "url": "https://jobs.ashbyhq.com/openai/08ee6514-216d-48f6-bbcc-71952ed783b6",
-          "firstSeen": "2026-12-04"
-        },
-        {
-          "id": "ashby:0ccaa00d-3255-4ec1-b29b-14a3d48f5fa4",
-          "title": "Public Sector Partnerships Program Manager",
-          "url": "https://jobs.ashbyhq.com/openai/0ccaa00d-3255-4ec1-b29b-14a3d48f5fa4",
-          "firstSeen": "2026-12-04"
-        },
-        {
-          "id": "ashby:c4052d28-33e9-48d1-88f7-cb9c545b6f7a",
-          "title": "Quantitative Intelligence Analyst, Violent Activities",
-          "url": "https://jobs.ashbyhq.com/openai/c4052d28-33e9-48d1-88f7-cb9c545b6f7a",
-          "firstSeen": "2026-12-04"
-        },
-        {
-          "id": "ashby:445b8437-ce19-4344-8cd8-fafab39dda80",
-          "title": "Research Engineer / Research Scientist, Life Sciences",
-          "url": "https://jobs.ashbyhq.com/openai/445b8437-ce19-4344-8cd8-fafab39dda80",
-          "firstSeen": "2026-12-04"
-        },
-        {
-          "id": "ashby:ee68d519-f91d-452e-b0fd-65b325299a72",
-          "title": "Executive Recruiting Coordinator",
-          "url": "https://jobs.ashbyhq.com/openai/ee68d519-f91d-452e-b0fd-65b325299a72",
-          "firstSeen": "2026-12-04"
+          "id": "ashby:01544f6d-d9df-4c89-8e82-3e096db4a48b",
+          "title": "Strategic Intelligence Analyst, Weapons and Violent Activities",
+          "url": "https://jobs.ashbyhq.com/openai/01544f6d-d9df-4c89-8e82-3e096db4a48b",
+          "firstSeen": "2026-12-05"
         }
       ]
     },
@@ -2753,7 +2847,7 @@
       "url": "https://stripe.com/jobs/search?office_locations=Europe--Amsterdam&office_locations=Europe--Berlin&office_locations=Europe--Bucharest&office_locations=Europe--Dublin&office_locations=Europe--London&office_locations=Europe--Madrid&office_locations=Europe--Paris&office_locations=Europe--Stockholm&office_locations=Europe--Warsaw&tags=University",
       "source": "generic:dom",
       "status": "ok",
-      "lastCheckedAt": "2026-12-04T06:32:06+00:00",
+      "lastCheckedAt": "2026-12-05T14:52:08+00:00",
       "totalOpen": 16,
       "knownIds": [
         "h:3b552a66d502de1f",
@@ -2877,8 +2971,8 @@
       "url": "https://www.databricks.com/company/careers/open-positions?department=University%20Recruiting&location=all",
       "source": "generic:dom",
       "status": "ok",
-      "lastCheckedAt": "2026-12-04T06:32:12+00:00",
-      "totalOpen": 18,
+      "lastCheckedAt": "2026-12-05T14:52:14+00:00",
+      "totalOpen": 17,
       "knownIds": [
         "h:862ec25cd867dfba",
         "h:c197549d5630490f",
@@ -2887,7 +2981,6 @@
         "h:60f503578fa58a57",
         "h:59d42e158544bede",
         "h:9de3c33140885bbf",
-        "h:9563a7472cbd267e",
         "h:9bc59825b0c8de6f",
         "h:ed6809f33eab9124",
         "h:841b88c13ec086ca",
@@ -2934,11 +3027,6 @@
           "id": "h:9de3c33140885bbf",
           "title": "Product Management Intern (2027) - Berlin Berlin, Germany",
           "url": "https://www.databricks.com/company/careers/university-recruiting---product/product-management-intern-2027---berlin-8145776002"
-        },
-        {
-          "id": "h:9563a7472cbd267e",
-          "title": "Product Management Intern (Summer 2027) Bellevue, Washington; Mountain View, California; San Francisco, California",
-          "url": "https://www.databricks.com/company/careers/university-recruiting---product/product-management-intern-summer-2027-6883068002"
         },
         {
           "id": "h:9bc59825b0c8de6f",
@@ -3000,8 +3088,8 @@
       "url": "https://www.palantir.com/careers/open-positions/?location=Europe+%26+Middle+East",
       "source": "lever:palantir",
       "status": "ok",
-      "lastCheckedAt": "2026-12-04T06:32:17+00:00",
-      "totalOpen": 304,
+      "lastCheckedAt": "2026-12-05T14:52:18+00:00",
+      "totalOpen": 302,
       "knownIds": [
         "lever:6ed76ce8-4156-4b60-b120-403538bd66cd",
         "lever:ac978161-6f46-4f6b-ad9e-a258e642751c",
@@ -3048,6 +3136,7 @@
         "lever:5f39f83b-ef08-4ee8-afda-a2c77440598f",
         "lever:6f5cf287-1d3e-4c10-abf6-18cf4c955ded",
         "lever:802add74-04cf-479c-9479-ff3043940e29",
+        "lever:e2a3c133-7964-4e64-ba17-84a8b0b19506",
         "lever:ead4e034-e6e1-4993-86d1-ad9b8e2933a5",
         "lever:8c95f750-9d42-456e-91fd-464ad87e4b83",
         "lever:774cf5c9-bf6a-4d77-bf60-d50ef1beb1a0",
@@ -3120,7 +3209,7 @@
         "lever:2da4be12-bc7a-4950-87db-e9d68d955ff7",
         "lever:c44510a1-9537-4c52-ae81-51546979fe47",
         "lever:b72abc17-293d-47e0-a094-c1ab0016b794",
-        "lever:12d13a31-5764-4678-8835-809f0deae49b",
+        "lever:320bc538-d707-4976-9ad1-44568c0a8ab9",
         "lever:1e77a5e8-9843-4516-a186-7c24f0ff07a0",
         "lever:36b26f06-1e25-4c33-8548-c9e70add0784",
         "lever:4bfef5e0-6689-4db8-9ffe-ab6df6836845",
@@ -3144,13 +3233,10 @@
         "lever:bd500579-5e1c-441f-b42f-66822d07dbba",
         "lever:7fa0ceca-c30e-48de-9b27-f98469c374f3",
         "lever:74aed644-d963-4c5d-b7a0-149bc35f9c50",
-        "lever:7dc7e7c3-39bf-4f4e-a8eb-e38a4a0af238",
-        "lever:d879b190-b6a1-41e1-9eca-bf94d36037e1",
         "lever:61eaa54c-e1b7-4064-afad-f7df3d48d652",
         "lever:fd952b52-7b9c-4056-a3dd-0bc41fcfe603",
         "lever:62d74def-2134-427d-baa0-4783f2187266",
         "lever:b14585f4-9a68-49e8-97af-3f03f2a6c357",
-        "lever:5f3f9547-2aea-4ac2-995d-e8fa53b16e39",
         "lever:a468565d-8502-4baf-8788-b7ffe233b725",
         "lever:d73f352a-1449-4e33-9017-d76deb3a2c0b",
         "lever:99ab8dbd-fd69-4216-8c2a-09a202a1cb17",
@@ -3535,6 +3621,11 @@
           "url": "https://jobs.lever.co/palantir/802add74-04cf-479c-9479-ff3043940e29"
         },
         {
+          "id": "lever:e2a3c133-7964-4e64-ba17-84a8b0b19506",
+          "title": "Deployment Strategist - US Government",
+          "url": "https://jobs.lever.co/palantir/e2a3c133-7964-4e64-ba17-84a8b0b19506"
+        },
+        {
           "id": "lever:ead4e034-e6e1-4993-86d1-ad9b8e2933a5",
           "title": "Deployment Strategist - US Government",
           "url": "https://jobs.lever.co/palantir/ead4e034-e6e1-4993-86d1-ad9b8e2933a5"
@@ -3603,14 +3694,21 @@
           "id": "lever:00c2c97b-8514-4617-9883-e53e486b6dcd",
           "title": "Forward Deployed Enablement Engineer - Customer Success",
           "url": "https://jobs.lever.co/palantir/00c2c97b-8514-4617-9883-e53e486b6dcd"
-        },
-        {
-          "id": "lever:4cba9c95-d16f-440d-83e7-2352480f689f",
-          "title": "Forward Deployed Enablement Engineer - Customer Success",
-          "url": "https://jobs.lever.co/palantir/4cba9c95-d16f-440d-83e7-2352480f689f"
         }
       ],
       "recentItems": [
+        {
+          "id": "lever:e2a3c133-7964-4e64-ba17-84a8b0b19506",
+          "title": "Deployment Strategist - US Government",
+          "url": "https://jobs.lever.co/palantir/e2a3c133-7964-4e64-ba17-84a8b0b19506",
+          "firstSeen": "2026-12-05"
+        },
+        {
+          "id": "lever:320bc538-d707-4976-9ad1-44568c0a8ab9",
+          "title": "Industrial Security Specialist",
+          "url": "https://jobs.lever.co/palantir/320bc538-d707-4976-9ad1-44568c0a8ab9",
+          "firstSeen": "2026-12-05"
+        },
         {
           "id": "lever:d73f352a-1449-4e33-9017-d76deb3a2c0b",
           "title": "People Operations Specialist",
@@ -3776,10 +3874,16 @@
       ],
       "newItems": [
         {
-          "id": "lever:d73f352a-1449-4e33-9017-d76deb3a2c0b",
-          "title": "People Operations Specialist",
-          "url": "https://jobs.lever.co/palantir/d73f352a-1449-4e33-9017-d76deb3a2c0b",
-          "firstSeen": "2026-12-04"
+          "id": "lever:e2a3c133-7964-4e64-ba17-84a8b0b19506",
+          "title": "Deployment Strategist - US Government",
+          "url": "https://jobs.lever.co/palantir/e2a3c133-7964-4e64-ba17-84a8b0b19506",
+          "firstSeen": "2026-12-05"
+        },
+        {
+          "id": "lever:320bc538-d707-4976-9ad1-44568c0a8ab9",
+          "title": "Industrial Security Specialist",
+          "url": "https://jobs.lever.co/palantir/320bc538-d707-4976-9ad1-44568c0a8ab9",
+          "firstSeen": "2026-12-05"
         }
       ]
     },
@@ -3789,9 +3893,10 @@
       "url": "https://careers.datadoghq.com/all-jobs/?time_type%5B0%5D=Early%20Career",
       "source": "generic:api",
       "status": "ok",
-      "lastCheckedAt": "2026-12-04T06:32:19+00:00",
-      "totalOpen": 8,
+      "lastCheckedAt": "2026-12-05T14:52:20+00:00",
+      "totalOpen": 9,
       "knownIds": [
+        "h:aed5b8a84e9cdc2b",
         "h:a521c755aa6e8f53",
         "h:03364200e1529c3d",
         "h:f84088808e23fdff",
@@ -3802,6 +3907,11 @@
         "h:9a0f4b9ae218192f"
       ],
       "openItems": [
+        {
+          "id": "h:aed5b8a84e9cdc2b",
+          "title": "Sales Development Representative",
+          "url": "https://careers.datadoghq.com/detail/7531575/?gh_jid=7531575"
+        },
         {
           "id": "h:a521c755aa6e8f53",
           "title": "Sales Development Representative",
@@ -3845,6 +3955,12 @@
       ],
       "recentItems": [
         {
+          "id": "h:aed5b8a84e9cdc2b",
+          "title": "Sales Development Representative",
+          "url": "https://careers.datadoghq.com/detail/7531575/?gh_jid=7531575",
+          "firstSeen": "2026-12-05"
+        },
+        {
           "id": "h:a521c755aa6e8f53",
           "title": "Sales Development Representative",
           "url": "https://careers.datadoghq.com/detail/7806043/?gh_jid=7806043",
@@ -3867,26 +3983,14 @@
           "title": "Sales Development Representative",
           "url": "https://careers.datadoghq.com/detail/8042600/?gh_jid=8042600",
           "firstSeen": "2026-11-21"
-        },
-        {
-          "id": "h:aed5b8a84e9cdc2b",
-          "title": "Sales Development Representative",
-          "url": "https://careers.datadoghq.com/detail/7531575/?gh_jid=7531575",
-          "firstSeen": "2026-11-21"
         }
       ],
       "newItems": [
         {
-          "id": "h:a521c755aa6e8f53",
+          "id": "h:aed5b8a84e9cdc2b",
           "title": "Sales Development Representative",
-          "url": "https://careers.datadoghq.com/detail/7806043/?gh_jid=7806043",
-          "firstSeen": "2026-12-04"
-        },
-        {
-          "id": "h:03364200e1529c3d",
-          "title": "Sales Development Representative (Indonesia Market)",
-          "url": "https://careers.datadoghq.com/detail/8440361/?gh_jid=8440361",
-          "firstSeen": "2026-12-04"
+          "url": "https://careers.datadoghq.com/detail/7531575/?gh_jid=7531575",
+          "firstSeen": "2026-12-05"
         }
       ]
     },
@@ -3896,7 +4000,7 @@
       "url": "https://www.lifeattinder.com/positions",
       "source": "generic:api",
       "status": "ok",
-      "lastCheckedAt": "2026-12-04T06:32:24+00:00",
+      "lastCheckedAt": "2026-12-05T14:52:25+00:00",
       "totalOpen": 47,
       "knownIds": [
         "h:22aad9d512939307",
@@ -4348,20 +4452,7 @@
           "firstSeen": "2026-11-21"
         }
       ],
-      "newItems": [
-        {
-          "id": "h:22aad9d512939307",
-          "title": "Staff Product Manager, Trust & Safety",
-          "url": "https://jobs.lever.co/matchgroup/28241ecb-8e24-468e-b716-b15f357b21b3/apply",
-          "firstSeen": "2026-12-04"
-        },
-        {
-          "id": "h:ccde9125fbee158d",
-          "title": "Staff Product Manager, Trust & Safety",
-          "url": "https://jobs.lever.co/matchgroup/28241ecb-8e24-468e-b716-b15f357b21b3/apply",
-          "firstSeen": "2026-12-04"
-        }
-      ]
+      "newItems": []
     },
     {
       "id": "nvidia",
@@ -4369,7 +4460,7 @@
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite?locationHierarchy1=2fcb99c455831013ea52e6c3067832b4&locationHierarchy1=2fcb99c455831013ea52e9ef1a0032ba&locationHierarchy1=2fcb99c455831013ea52d8783aa0329c&locationHierarchy1=e5375aecc8d9103bebfb513cb69200d4&locationHierarchy1=2fcb99c455831013ea52d0e0e4583290&locationHierarchy1=7bcfe8379f6b01ad4d347d1ca87689a6&locationHierarchy1=2fcb99c455831013ea52a6cbc15f3248&locationHierarchy1=2fcb99c455831013ea52aa2df70e324e&locationHierarchy1=2fcb99c455831013ea52adc65f5d3254&locationHierarchy1=d21cf68980ad0121a67d319db107a200&jobFamilyGroup=0c40f6bd1d8f10ae43ffaefd46dc7e78",
       "source": "generic:api",
       "status": "blocked",
-      "lastCheckedAt": "2026-12-04T06:32:29+00:00",
+      "lastCheckedAt": "2026-12-05T14:52:29+00:00",
       "totalOpen": 20,
       "knownIds": [
         "h:0dc53cde90ada17b",
@@ -4854,7 +4945,7 @@
       "url": "https://www.xtxmarkets.com/careers/",
       "source": "greenhouse:xtxmarketstechnologies",
       "status": "ok",
-      "lastCheckedAt": "2026-12-04T06:32:34+00:00",
+      "lastCheckedAt": "2026-12-05T14:52:34+00:00",
       "totalOpen": 7,
       "knownIds": [
         "greenhouse:7831489003",
@@ -4924,7 +5015,7 @@
       "url": "https://www.janestreet.com/join-jane-street/open-roles/?type=students-and-new-grads&location=london",
       "source": "generic:dom",
       "status": "ok",
-      "lastCheckedAt": "2026-12-04T06:32:34+00:00",
+      "lastCheckedAt": "2026-12-05T14:52:34+00:00",
       "totalOpen": 22,
       "knownIds": [
         "h:4779e2886ed0f28a",
@@ -4932,17 +5023,17 @@
         "h:7a0e51bd23f24ece",
         "h:47b13265502f5099",
         "h:989e7e7e8f9d3ad9",
-        "h:53f6aaeea49af35e",
         "h:13aa8f27ab0dd1f7",
-        "h:48097e5679096901",
+        "h:53f6aaeea49af35e",
         "h:7d50bbcdabfb35d6",
+        "h:48097e5679096901",
         "h:7f6f027787a4733d",
         "h:a4bdb65742672bf8",
         "h:6991247940cf1864",
         "h:d64df6bb32857122",
         "h:fe0550a98ca612f4",
-        "h:377e2f906d3197cc",
         "h:a21a80c789a950d8",
+        "h:377e2f906d3197cc",
         "h:2dc1a729813be61b",
         "h:ba0b24ce7db2fa4c",
         "h:f21e98276953a6d5",
@@ -4977,24 +5068,24 @@
           "url": "https://www.janestreet.com/join-jane-street/position/8648474002/"
         },
         {
-          "id": "h:53f6aaeea49af35e",
-          "title": "Machine Learning Researcher Full-Time: New Grad London Trading, Research, and Machine Learning Permanent",
-          "url": "https://www.janestreet.com/join-jane-street/position/8576931002/"
-        },
-        {
           "id": "h:13aa8f27ab0dd1f7",
           "title": "Machine Learning Researcher Internship London Trading, Research, and Machine Learning June-September",
           "url": "https://www.janestreet.com/join-jane-street/position/8594416002/"
         },
         {
-          "id": "h:48097e5679096901",
-          "title": "Software Engineer Internship London Technology June-September",
-          "url": "https://www.janestreet.com/join-jane-street/position/8589868002/"
+          "id": "h:53f6aaeea49af35e",
+          "title": "Machine Learning Researcher Full-Time: New Grad London Trading, Research, and Machine Learning Permanent",
+          "url": "https://www.janestreet.com/join-jane-street/position/8576931002/"
         },
         {
           "id": "h:7d50bbcdabfb35d6",
           "title": "Software Engineer Full-Time: New Grad London Technology Permanent",
           "url": "https://www.janestreet.com/join-jane-street/position/8647260002/"
+        },
+        {
+          "id": "h:48097e5679096901",
+          "title": "Software Engineer Internship London Technology June-September",
+          "url": "https://www.janestreet.com/join-jane-street/position/8589868002/"
         },
         {
           "id": "h:7f6f027787a4733d",
@@ -5022,14 +5113,14 @@
           "url": "https://www.janestreet.com/join-jane-street/position/8651274002/"
         },
         {
-          "id": "h:377e2f906d3197cc",
-          "title": "Linux Engineer Full-Time: New Grad London Technology Permanent",
-          "url": "https://www.janestreet.com/join-jane-street/position/8651286002/"
-        },
-        {
           "id": "h:a21a80c789a950d8",
           "title": "Linux Engineer Internship London Technology June-September",
           "url": "https://www.janestreet.com/join-jane-street/position/8626146002/"
+        },
+        {
+          "id": "h:377e2f906d3197cc",
+          "title": "Linux Engineer Full-Time: New Grad London Technology Permanent",
+          "url": "https://www.janestreet.com/join-jane-street/position/8651286002/"
         },
         {
           "id": "h:2dc1a729813be61b",
@@ -5078,7 +5169,7 @@
       "url": "https://www.citadel.com/careers/open-opportunities?experience-filter=internships&selected-job-sections=388,389,387,390&current_page=1&sort_order=DESC&per_page=10&action=careers_listing_filter",
       "source": "generic:dom",
       "status": "blocked",
-      "lastCheckedAt": "2026-12-04T06:32:39+00:00",
+      "lastCheckedAt": "2026-12-05T14:52:38+00:00",
       "totalOpen": 38,
       "knownIds": [
         "h:499bf7a00acc17bc",
@@ -5322,7 +5413,7 @@
       "url": "https://tower-research.com/open-positions/",
       "source": "generic:static",
       "status": "ok",
-      "lastCheckedAt": "2026-12-04T06:32:44+00:00",
+      "lastCheckedAt": "2026-12-05T14:52:43+00:00",
       "totalOpen": 0,
       "knownIds": [],
       "openItems": [],
@@ -5335,7 +5426,7 @@
       "url": "https://www.hudsonrivertrading.com/careers/?locations=london%2C&job-type=full-time-experienced%2Cparent_full-time-experienced%2Cfull-time-new-grad%2Cinternship%2C",
       "source": "greenhouse:hrttalentcommunity",
       "status": "blocked",
-      "lastCheckedAt": "2026-12-04T06:32:49+00:00",
+      "lastCheckedAt": "2026-12-05T14:52:47+00:00",
       "totalOpen": 3,
       "knownIds": [
         "greenhouse:3432773",
@@ -5369,7 +5460,7 @@
       "url": "https://www.optiver.com/join-us/jobs/?search=internship&location=amsterdam&location=london&level=early-careers&level=graduate&level=internship",
       "source": "generic:dom",
       "status": "ok",
-      "lastCheckedAt": "2026-12-04T06:32:53+00:00",
+      "lastCheckedAt": "2026-12-05T14:52:52+00:00",
       "totalOpen": 10,
       "knownIds": [
         "h:3ed1fbf159fe5a5a",
@@ -5444,7 +5535,7 @@
       "url": "https://www.imc.com/eu/careers/students-graduates",
       "source": "generic:dom",
       "status": "ok",
-      "lastCheckedAt": "2026-12-04T06:32:59+00:00",
+      "lastCheckedAt": "2026-12-05T14:52:57+00:00",
       "totalOpen": 11,
       "knownIds": [
         "h:37fc0fc330d98901",
@@ -5525,8 +5616,8 @@
       "url": "https://www.jumptrading.com/hr/students-new-grads",
       "source": "generic:api",
       "status": "ok",
-      "lastCheckedAt": "2026-12-04T06:33:05+00:00",
-      "totalOpen": 83,
+      "lastCheckedAt": "2026-12-05T14:53:03+00:00",
+      "totalOpen": 81,
       "knownIds": [
         "h:7a9b6ef708e47e4c",
         "h:e1ae0e67da437c77",
@@ -5542,39 +5633,39 @@
         "h:44845bd2fa4d2839",
         "h:af6c259dbc9875e7",
         "h:c86116a95b191b74",
-        "h:d114c97e760b0b3e",
         "h:13962cdd7ffd38a5",
+        "h:d114c97e760b0b3e",
         "h:7c770b580d652e5a",
         "h:2e3c895cb2134549",
         "h:fd668c00b6068142",
         "h:e1470686b45f2f8c",
         "h:0a41ece1dc9e24a2",
         "h:fd5f4d42f76fbb6b",
-        "h:3ebe9a523f3717ce",
-        "h:0843afe7fb257af6",
         "h:0966d501a3c3e475",
         "h:e0b7351bfb7dd53b",
+        "h:3ebe9a523f3717ce",
+        "h:0843afe7fb257af6",
+        "h:9c78a1f7362a3651",
         "h:18be8bc0e6b218ef",
         "h:6a810a51b1fa312f",
-        "h:9c78a1f7362a3651",
-        "h:5a9a4ab2ed7e6d72",
-        "h:d9fc569a7f5a225e",
         "h:a37311e873192f7b",
+        "h:d9fc569a7f5a225e",
+        "h:5a9a4ab2ed7e6d72",
         "h:4984cee3c7c5abbd",
         "h:e7fce23456e38f1d",
         "h:9e5f6607602c7065",
         "h:c9b55631fc89eb7c",
+        "h:1dabe766767ff32c",
         "h:1a5b93858e03bdfb",
         "h:0c1b5a36e283f541",
         "h:b6f76bc056130b5a",
         "h:5a5416ff84240c9c",
         "h:35215d7a1307cbc5",
         "h:1ca2f7dc7bb93ddc",
-        "h:cae1feab8106798d",
         "h:f97e41d4c40a4940",
         "h:6f94b67b5685f53d",
-        "h:03a8bb46b8370607",
         "h:9972a0ba6532a10b",
+        "h:03a8bb46b8370607",
         "h:a2381446fb41872b",
         "h:767fca05ced4bf06",
         "h:4d4df3f0978fd5a3",
@@ -5590,9 +5681,9 @@
         "h:fd8d235cb300a0cc",
         "h:49a921a993eac88d",
         "h:c272eae627076d97",
-        "h:4306aefb2b30dc89",
-        "h:ec9743a2de2845a7",
         "h:9cc486290355dc15",
+        "h:ec9743a2de2845a7",
+        "h:4306aefb2b30dc89",
         "h:9c8748879a8b5eba",
         "h:e356b3ef289f4770",
         "h:79da7754e93dea64",
@@ -5603,8 +5694,6 @@
         "h:cec5e33cd32a71bb",
         "h:e4e7848e4748a661",
         "h:79d8e0503c801aea",
-        "h:1b824af12bae4f20",
-        "h:1fa318fe4f842213",
         "h:9d2b26f2d04e0bf4",
         "h:ebc4425189111d28",
         "h:43d78b10be67d6ae",
@@ -5684,14 +5773,14 @@
           "url": "https://www.jumptrading.com/hr/job?gh_jid=8010307"
         },
         {
-          "id": "h:d114c97e760b0b3e",
-          "title": "Campus Quantitative Researcher (Intern)",
-          "url": "https://www.jumptrading.com/hr/job?gh_jid=8027900"
-        },
-        {
           "id": "h:13962cdd7ffd38a5",
           "title": "Campus Quantitative Researcher (Intern)",
           "url": "https://www.jumptrading.com/hr/job?gh_jid=8027939"
+        },
+        {
+          "id": "h:d114c97e760b0b3e",
+          "title": "Campus Quantitative Researcher (Intern)",
+          "url": "https://www.jumptrading.com/hr/job?gh_jid=8027900"
         },
         {
           "id": "h:7c770b580d652e5a",
@@ -5724,6 +5813,16 @@
           "url": "https://www.jumptrading.com/hr/job?gh_jid=8050801"
         },
         {
+          "id": "h:0966d501a3c3e475",
+          "title": "Campus Quantitative Trader (Intern)",
+          "url": "https://www.jumptrading.com/hr/job?gh_jid=8050772"
+        },
+        {
+          "id": "h:e0b7351bfb7dd53b",
+          "title": "Campus Quantitative Trader (Intern)",
+          "url": "https://www.jumptrading.com/hr/job?gh_jid=8027922"
+        },
+        {
           "id": "h:3ebe9a523f3717ce",
           "title": "Campus Quantitative Trader (Intern)",
           "url": "https://www.jumptrading.com/hr/job?gh_jid=8027941"
@@ -5734,14 +5833,9 @@
           "url": "https://www.jumptrading.com/hr/job?gh_jid=7848371"
         },
         {
-          "id": "h:0966d501a3c3e475",
-          "title": "Campus Quantitative Trader (Intern)",
-          "url": "https://www.jumptrading.com/hr/job?gh_jid=8050772"
-        },
-        {
-          "id": "h:e0b7351bfb7dd53b",
-          "title": "Campus Quantitative Trader (Intern)",
-          "url": "https://www.jumptrading.com/hr/job?gh_jid=8027922"
+          "id": "h:9c78a1f7362a3651",
+          "title": "Campus Systems Engineer (Full-Time)",
+          "url": "https://www.jumptrading.com/hr/job?gh_jid=8008306"
         },
         {
           "id": "h:18be8bc0e6b218ef",
@@ -5754,14 +5848,9 @@
           "url": "https://www.jumptrading.com/hr/job?gh_jid=7215943"
         },
         {
-          "id": "h:9c78a1f7362a3651",
-          "title": "Campus Systems Engineer (Full-Time)",
-          "url": "https://www.jumptrading.com/hr/job?gh_jid=8008306"
-        },
-        {
-          "id": "h:5a9a4ab2ed7e6d72",
+          "id": "h:a37311e873192f7b",
           "title": "Campus Systems Engineer (Intern)",
-          "url": "https://www.jumptrading.com/hr/job?gh_jid=8000323"
+          "url": "https://www.jumptrading.com/hr/job?gh_jid=8007788"
         },
         {
           "id": "h:d9fc569a7f5a225e",
@@ -5769,9 +5858,9 @@
           "url": "https://www.jumptrading.com/hr/job?gh_jid=8027952"
         },
         {
-          "id": "h:a37311e873192f7b",
+          "id": "h:5a9a4ab2ed7e6d72",
           "title": "Campus Systems Engineer (Intern)",
-          "url": "https://www.jumptrading.com/hr/job?gh_jid=8007788"
+          "url": "https://www.jumptrading.com/hr/job?gh_jid=8000323"
         },
         {
           "id": "h:4984cee3c7c5abbd",
@@ -5792,6 +5881,11 @@
           "id": "h:c9b55631fc89eb7c",
           "title": "Data Engineer",
           "url": "https://www.jumptrading.com/hr/job?gh_jid=8171060"
+        },
+        {
+          "id": "h:1dabe766767ff32c",
+          "title": "Data Operations Lead",
+          "url": "https://www.jumptrading.com/hr/job?gh_jid=8223525"
         },
         {
           "id": "h:1a5b93858e03bdfb",
@@ -5824,11 +5918,6 @@
           "url": "https://www.jumptrading.com/hr/job?gh_jid=6004172"
         },
         {
-          "id": "h:cae1feab8106798d",
-          "title": "Fee Reconciliation Analyst | Finance",
-          "url": "https://www.jumptrading.com/hr/job?gh_jid=8139254"
-        },
-        {
           "id": "h:f97e41d4c40a4940",
           "title": "HPC Operations Engineer",
           "url": "https://www.jumptrading.com/hr/job?gh_jid=6786146"
@@ -5839,14 +5928,14 @@
           "url": "https://www.jumptrading.com/hr/job?gh_jid=8429873"
         },
         {
-          "id": "h:03a8bb46b8370607",
-          "title": "HPC Systems Engineer",
-          "url": "https://www.jumptrading.com/hr/job?gh_jid=8394510"
-        },
-        {
           "id": "h:9972a0ba6532a10b",
           "title": "HPC Systems Engineer",
           "url": "https://www.jumptrading.com/hr/job?gh_jid=7405156"
+        },
+        {
+          "id": "h:03a8bb46b8370607",
+          "title": "HPC Systems Engineer",
+          "url": "https://www.jumptrading.com/hr/job?gh_jid=8394510"
         },
         {
           "id": "h:a2381446fb41872b",
@@ -5915,6 +6004,12 @@
         }
       ],
       "recentItems": [
+        {
+          "id": "h:1dabe766767ff32c",
+          "title": "Data Operations Lead",
+          "url": "https://www.jumptrading.com/hr/job?gh_jid=8223525",
+          "firstSeen": "2026-12-05"
+        },
         {
           "id": "h:1e33853517fe82a9",
           "title": "Python Software Engineer",
@@ -6054,7 +6149,14 @@
           "firstSeen": "2026-11-21"
         }
       ],
-      "newItems": []
+      "newItems": [
+        {
+          "id": "h:1dabe766767ff32c",
+          "title": "Data Operations Lead",
+          "url": "https://www.jumptrading.com/hr/job?gh_jid=8223525",
+          "firstSeen": "2026-12-05"
+        }
+      ]
     },
     {
       "id": "susquehanna-sig",
@@ -6062,7 +6164,7 @@
       "url": "https://careers.sig.com/intern-co-op/jobs?tags1=Technology%20-%20Software%20Engineering&page=1",
       "source": "generic:dom",
       "status": "ok",
-      "lastCheckedAt": "2026-12-04T06:33:11+00:00",
+      "lastCheckedAt": "2026-12-05T14:53:08+00:00",
       "totalOpen": 1,
       "knownIds": [
         "h:14623ababa7b1341"
@@ -6096,7 +6198,7 @@
       "url": "https://www.mavensecurities.com/jobs/",
       "source": "generic:dom",
       "status": "ok",
-      "lastCheckedAt": "2026-12-04T06:33:17+00:00",
+      "lastCheckedAt": "2026-12-05T14:53:13+00:00",
       "totalOpen": 1,
       "knownIds": [
         "h:7a42fa69b02775c3"
@@ -6124,7 +6226,7 @@
       "url": "https://akunacapital.com/careers/?experience=Early%20Careers",
       "source": "generic:api",
       "status": "ok",
-      "lastCheckedAt": "2026-12-04T06:33:23+00:00",
+      "lastCheckedAt": "2026-12-05T14:53:19+00:00",
       "totalOpen": 29,
       "knownIds": [
         "h:02d74e4f4e95c6e5",
@@ -6362,7 +6464,7 @@
       "url": "https://www.gresearch.com/vacancies/?specialism%5B%5D=software-engineering&location%5B%5D=london",
       "source": "generic:dom",
       "status": "ok",
-      "lastCheckedAt": "2026-12-04T06:33:27+00:00",
+      "lastCheckedAt": "2026-12-05T14:53:23+00:00",
       "totalOpen": 30,
       "knownIds": [
         "h:8eef264f9cc7c9c2",
@@ -6383,14 +6485,14 @@
         "h:f7fe6a752ce58693",
         "h:64dd00a0c911896e",
         "h:0f929faa5e5192bf",
-        "h:4d282a5b11d458f0",
         "h:d961e7d48396b449",
         "h:aba63a547a1c68ac",
         "h:7941a81199689e5f",
+        "h:4d282a5b11d458f0",
         "h:e4631fe1aaf0d62a",
         "h:3e206de4becc98a5",
-        "h:3924d49e7ab4afc1",
         "h:428f0ee5f7315e16",
+        "h:3924d49e7ab4afc1",
         "h:40c4d1569993382c",
         "h:281b01e3ce5c3574",
         "h:919b9ae99f77d0a1",
@@ -6488,11 +6590,6 @@
           "url": "https://www.gresearch.com/vacancies/engineering-manager/"
         },
         {
-          "id": "h:4d282a5b11d458f0",
-          "title": "Observability Engineer London",
-          "url": "https://www.gresearch.com/vacancies/observability-engineer/"
-        },
-        {
           "id": "h:d961e7d48396b449",
           "title": "Machine Learning Engineer London",
           "url": "https://www.gresearch.com/vacancies/machine-learning-engineer-2/"
@@ -6508,6 +6605,11 @@
           "url": "https://www.gresearch.com/vacancies/machine-learning-workflow-engineer/"
         },
         {
+          "id": "h:4d282a5b11d458f0",
+          "title": "Observability Engineer London",
+          "url": "https://www.gresearch.com/vacancies/observability-engineer/"
+        },
+        {
           "id": "h:e4631fe1aaf0d62a",
           "title": "Performance Engineering Manager London",
           "url": "https://www.gresearch.com/vacancies/performance-engineering-manager/"
@@ -6518,14 +6620,14 @@
           "url": "https://www.gresearch.com/vacancies/production-software-engineer/"
         },
         {
-          "id": "h:3924d49e7ab4afc1",
-          "title": "Quantitative Developer London",
-          "url": "https://www.gresearch.com/vacancies/quantitative-developer/"
-        },
-        {
           "id": "h:428f0ee5f7315e16",
           "title": "Machine Learning Engineer London",
           "url": "https://www.gresearch.com/vacancies/machine-learning-engineer/"
+        },
+        {
+          "id": "h:3924d49e7ab4afc1",
+          "title": "Quantitative Developer London",
+          "url": "https://www.gresearch.com/vacancies/quantitative-developer/"
         },
         {
           "id": "h:40c4d1569993382c",
@@ -6594,7 +6696,7 @@
       "url": "https://www.headlandstech.com/careers/",
       "source": "greenhouse:headlandstechnologiesllc",
       "status": "ok",
-      "lastCheckedAt": "2026-12-04T06:33:35+00:00",
+      "lastCheckedAt": "2026-12-05T14:53:30+00:00",
       "totalOpen": 8,
       "knownIds": [
         "greenhouse:4519663009",
@@ -6662,98 +6764,12 @@
       "id": "da-vinci-trading",
       "name": "Da Vinci Trading",
       "url": "https://davincitrading.com/careers/?e-filter-82520f4-greenhouse_office=amsterdam&e-filter-82520f4-greenhouse_department=development",
-      "source": "generic:dom",
+      "source": "generic:static",
       "status": "ok",
-      "lastCheckedAt": "2026-12-04T06:33:35+00:00",
-      "totalOpen": 14,
-      "knownIds": [
-        "h:116b7ba9ad35ea65",
-        "h:9a863959f229040a",
-        "h:2f124f60dab706d8",
-        "h:2dcb8e8801d7a0ae",
-        "h:3fa71cd944fcbbd2",
-        "h:f33d4e0c2617354a",
-        "h:c5fb8de7089963c7",
-        "h:40d4b9796e505ff6",
-        "h:78f2f54dfc7caae0",
-        "h:6f82c1b551a76a85",
-        "h:56540a4d3b45f630",
-        "h:dfd1ec7ac18b6617",
-        "h:6d561a485ecc243a",
-        "h:d121012a8fe66e15"
-      ],
-      "openItems": [
-        {
-          "id": "h:116b7ba9ad35ea65",
-          "title": "Amsterdam, North Holland, Netherlands Trading Surveillance Analyst Apply",
-          "url": "https://davincitrading.com/job/trading-surveillance-analyst/"
-        },
-        {
-          "id": "h:9a863959f229040a",
-          "title": "Miami, Florida, United States Trading Systems Engineer Apply",
-          "url": "https://davincitrading.com/job/trading-systems-engineer/"
-        },
-        {
-          "id": "h:2f124f60dab706d8",
-          "title": "Amsterdam, North Holland, Netherlands Quant Trading Intern Apply",
-          "url": "https://davincitrading.com/job/quant-trading-intern/"
-        },
-        {
-          "id": "h:2dcb8e8801d7a0ae",
-          "title": "Amsterdam, North Holland, Netherlands Low Latency Engineer Apply",
-          "url": "https://davincitrading.com/job/low-latency-engineer-2/"
-        },
-        {
-          "id": "h:3fa71cd944fcbbd2",
-          "title": "Miami, Florida, United States Low Latency Engineer Apply",
-          "url": "https://davincitrading.com/job/low-latency-engineer/"
-        },
-        {
-          "id": "h:f33d4e0c2617354a",
-          "title": "Amsterdam, North Holland, Netherlands Graduate Trading Risk Analyst Apply",
-          "url": "https://davincitrading.com/job/trading-risk-analyst/"
-        },
-        {
-          "id": "h:c5fb8de7089963c7",
-          "title": "Amsterdam, North Holland, Netherlands Graduate Trader Apply",
-          "url": "https://davincitrading.com/job/graduate-trader/"
-        },
-        {
-          "id": "h:40d4b9796e505ff6",
-          "title": "Miami, Florida, United States Graduate Quant Apply",
-          "url": "https://davincitrading.com/job/graduate-quant-miami/"
-        },
-        {
-          "id": "h:78f2f54dfc7caae0",
-          "title": "Amsterdam, North Holland, Netherlands Graduate Quant Apply",
-          "url": "https://davincitrading.com/job/graduate-quant/"
-        },
-        {
-          "id": "h:6f82c1b551a76a85",
-          "title": "Amsterdam, North Holland, Netherlands Experienced Trader Apply",
-          "url": "https://davincitrading.com/job/trader/"
-        },
-        {
-          "id": "h:56540a4d3b45f630",
-          "title": "Mumbai, Maharashtra, India Experienced Quant Apply",
-          "url": "https://davincitrading.com/job/quant-researcher-3/"
-        },
-        {
-          "id": "h:dfd1ec7ac18b6617",
-          "title": "Amsterdam, North Holland, Netherlands Experienced Quant Apply",
-          "url": "https://davincitrading.com/job/experienced-quant-amsterdam/"
-        },
-        {
-          "id": "h:6d561a485ecc243a",
-          "title": "Miami, Florida, United States Experienced Quant Apply",
-          "url": "https://davincitrading.com/job/experienced-quant/"
-        },
-        {
-          "id": "h:d121012a8fe66e15",
-          "title": "Hong Kong Experienced Quant Apply",
-          "url": "https://davincitrading.com/job/quant-researcher/"
-        }
-      ],
+      "lastCheckedAt": "2026-12-05T14:53:30+00:00",
+      "totalOpen": 0,
+      "knownIds": [],
+      "openItems": [],
       "recentItems": [
         {
           "id": "h:116b7ba9ad35ea65",
@@ -6848,7 +6864,7 @@
       "url": "https://www.alloptions-international.com/careers/",
       "source": "generic:static",
       "status": "ok",
-      "lastCheckedAt": "2026-12-04T06:33:42+00:00",
+      "lastCheckedAt": "2026-12-05T14:53:35+00:00",
       "totalOpen": 0,
       "knownIds": [],
       "openItems": [],
@@ -6861,7 +6877,7 @@
       "url": "https://careers.point72.com/?experience=internships&location=london",
       "source": "generic:static",
       "status": "ok",
-      "lastCheckedAt": "2026-12-04T06:33:49+00:00",
+      "lastCheckedAt": "2026-12-05T14:53:42+00:00",
       "totalOpen": 0,
       "knownIds": [],
       "openItems": [],
@@ -6874,7 +6890,7 @@
       "url": "https://careers.aqr.com/jobs/category/university-jobs?size=n_20_n",
       "source": "generic:dom",
       "status": "ok",
-      "lastCheckedAt": "2026-12-04T06:33:56+00:00",
+      "lastCheckedAt": "2026-12-05T14:53:47+00:00",
       "totalOpen": 3,
       "knownIds": [
         "h:e829d23e950b40e7",
@@ -6920,7 +6936,7 @@
       "url": "https://www.mwam.com/technology-internship-programme/",
       "source": "greenhouse:mwinternshipprogram",
       "status": "ok",
-      "lastCheckedAt": "2026-12-04T06:34:01+00:00",
+      "lastCheckedAt": "2026-12-05T14:53:52+00:00",
       "totalOpen": 8,
       "knownIds": [
         "greenhouse:8620541002",
@@ -6990,7 +7006,7 @@
       "url": "https://www.winton.com/opportunities?tag=technology#job-tags",
       "source": "greenhouse:winton",
       "status": "ok",
-      "lastCheckedAt": "2026-12-04T06:34:02+00:00",
+      "lastCheckedAt": "2026-12-05T14:53:53+00:00",
       "totalOpen": 9,
       "knownIds": [
         "greenhouse:4875785101",
@@ -7072,7 +7088,7 @@
       "url": "https://www.man.com/students-and-graduates",
       "source": "generic:static",
       "status": "ok",
-      "lastCheckedAt": "2026-12-04T06:34:03+00:00",
+      "lastCheckedAt": "2026-12-05T14:53:53+00:00",
       "totalOpen": 0,
       "knownIds": [],
       "openItems": [],
@@ -7085,7 +7101,7 @@
       "url": "https://careers.twosigma.com/careers/OpenRoles/?5079=%5B16718359%5D&5079_format=3144&5080=%5B16718775%2C16718776%5D&5080_format=3145&5081=%5B16718736%2C16718737%5D&5081_format=3146&listFilterMode=1&jobRecordsPerPage=10&",
       "source": "generic:dom",
       "status": "ok",
-      "lastCheckedAt": "2026-12-04T06:34:10+00:00",
+      "lastCheckedAt": "2026-12-05T14:54:01+00:00",
       "totalOpen": 9,
       "knownIds": [
         "h:63fe17042ed40b54",
@@ -7154,7 +7170,7 @@
       "url": "https://www.worldquant.com/career-listing/?location=&department=technology-division",
       "source": "generic:dom",
       "status": "ok",
-      "lastCheckedAt": "2026-12-04T06:34:18+00:00",
+      "lastCheckedAt": "2026-12-05T14:54:07+00:00",
       "totalOpen": 1,
       "knownIds": [
         "h:ba5ca033a07b2846"
@@ -7182,7 +7198,7 @@
       "url": "https://bambusdev.my.site.com/s/",
       "source": "generic:static",
       "status": "ok",
-      "lastCheckedAt": "2026-12-04T06:34:25+00:00",
+      "lastCheckedAt": "2026-12-05T14:54:13+00:00",
       "totalOpen": 0,
       "knownIds": [],
       "openItems": [],
@@ -7195,13 +7211,13 @@
       "url": "https://www.schonfeld.com/careers/students-and-early-career/",
       "source": "greenhouse:schonfeld",
       "status": "ok",
-      "lastCheckedAt": "2026-12-04T06:34:31+00:00",
-      "totalOpen": 64,
+      "lastCheckedAt": "2026-12-05T14:54:18+00:00",
+      "totalOpen": 66,
       "knownIds": [
         "greenhouse:8171703",
         "greenhouse:8171705",
-        "greenhouse:8346893",
         "greenhouse:8172070",
+        "greenhouse:8346893",
         "greenhouse:8171696",
         "greenhouse:8171692",
         "greenhouse:8356741",
@@ -7235,6 +7251,7 @@
         "greenhouse:8392955",
         "greenhouse:8367044",
         "greenhouse:8430186",
+        "greenhouse:7843959",
         "greenhouse:8164468",
         "greenhouse:8185693",
         "greenhouse:6772399",
@@ -7243,19 +7260,20 @@
         "greenhouse:8091369",
         "greenhouse:7517021",
         "greenhouse:8020671",
-        "greenhouse:8242761",
         "greenhouse:8020673",
+        "greenhouse:8242761",
+        "greenhouse:8331064",
         "greenhouse:8083510",
         "greenhouse:8226258",
         "greenhouse:8243907",
         "greenhouse:8324610",
         "greenhouse:8345840",
         "greenhouse:8264648",
-        "greenhouse:8288792",
         "greenhouse:8091383",
+        "greenhouse:8430252",
         "greenhouse:8285213",
-        "greenhouse:8119484",
         "greenhouse:8020496",
+        "greenhouse:8119484",
         "greenhouse:7541293",
         "greenhouse:8239432",
         "greenhouse:7402926",
@@ -7275,14 +7293,14 @@
           "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8171705"
         },
         {
-          "id": "greenhouse:8346893",
-          "title": "2027 Core Operations Intern",
-          "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8346893"
-        },
-        {
           "id": "greenhouse:8172070",
           "title": "2027 Core Operations Intern",
           "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8172070"
+        },
+        {
+          "id": "greenhouse:8346893",
+          "title": "2027 Core Operations Intern",
+          "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8346893"
         },
         {
           "id": "greenhouse:8171696",
@@ -7450,6 +7468,11 @@
           "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8430186"
         },
         {
+          "id": "greenhouse:7843959",
+          "title": "Market Data Analyst",
+          "url": "https://job-boards.greenhouse.io/schonfeld/jobs/7843959"
+        },
+        {
           "id": "greenhouse:8164468",
           "title": "Principal Software Engineer",
           "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8164468"
@@ -7490,14 +7513,19 @@
           "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8020671"
         },
         {
+          "id": "greenhouse:8020673",
+          "title": "Quant Strategist / Researcher - FX Volatility",
+          "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8020673"
+        },
+        {
           "id": "greenhouse:8242761",
           "title": "Quant Strategist / Researcher - FX Volatility",
           "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8242761"
         },
         {
-          "id": "greenhouse:8020673",
-          "title": "Quant Strategist / Researcher - FX Volatility",
-          "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8020673"
+          "id": "greenhouse:8331064",
+          "title": "Real Time Market Data Engineer",
+          "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8331064"
         },
         {
           "id": "greenhouse:8083510",
@@ -7530,14 +7558,14 @@
           "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8264648"
         },
         {
-          "id": "greenhouse:8288792",
-          "title": "Senior Software Engineer",
-          "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8288792"
-        },
-        {
           "id": "greenhouse:8091383",
           "title": "Senior Software Engineer",
           "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8091383"
+        },
+        {
+          "id": "greenhouse:8430252",
+          "title": "Software Engineer",
+          "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8430252"
         },
         {
           "id": "greenhouse:8285213",
@@ -7545,27 +7573,35 @@
           "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8285213"
         },
         {
-          "id": "greenhouse:8119484",
-          "title": "Strategist",
-          "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8119484"
-        },
-        {
           "id": "greenhouse:8020496",
           "title": "Strategist",
           "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8020496"
         },
         {
-          "id": "greenhouse:7541293",
-          "title": "Strategist - Equity Risk",
-          "url": "https://job-boards.greenhouse.io/schonfeld/jobs/7541293"
-        },
-        {
-          "id": "greenhouse:8239432",
-          "title": "Strategist, Risk",
-          "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8239432"
+          "id": "greenhouse:8119484",
+          "title": "Strategist",
+          "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8119484"
         }
       ],
       "recentItems": [
+        {
+          "id": "greenhouse:7843959",
+          "title": "Market Data Analyst",
+          "url": "https://job-boards.greenhouse.io/schonfeld/jobs/7843959",
+          "firstSeen": "2026-12-05"
+        },
+        {
+          "id": "greenhouse:8331064",
+          "title": "Real Time Market Data Engineer",
+          "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8331064",
+          "firstSeen": "2026-12-05"
+        },
+        {
+          "id": "greenhouse:8430252",
+          "title": "Software Engineer",
+          "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8430252",
+          "firstSeen": "2026-12-05"
+        },
         {
           "id": "greenhouse:8346893",
           "title": "2027 Core Operations Intern",
@@ -7583,12 +7619,6 @@
           "title": "Macro Trader",
           "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8430186",
           "firstSeen": "2026-12-02"
-        },
-        {
-          "id": "greenhouse:7843959",
-          "title": "Market Data Analyst",
-          "url": "https://job-boards.greenhouse.io/schonfeld/jobs/7843959",
-          "firstSeen": "2026-11-30"
         },
         {
           "id": "greenhouse:8171703",
@@ -7689,16 +7719,22 @@
       ],
       "newItems": [
         {
-          "id": "greenhouse:8346893",
-          "title": "2027 Core Operations Intern",
-          "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8346893",
-          "firstSeen": "2026-12-04"
+          "id": "greenhouse:7843959",
+          "title": "Market Data Analyst",
+          "url": "https://job-boards.greenhouse.io/schonfeld/jobs/7843959",
+          "firstSeen": "2026-12-05"
         },
         {
-          "id": "greenhouse:8441281",
-          "title": "Director, Systematic COO Office",
-          "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8441281",
-          "firstSeen": "2026-12-04"
+          "id": "greenhouse:8331064",
+          "title": "Real Time Market Data Engineer",
+          "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8331064",
+          "firstSeen": "2026-12-05"
+        },
+        {
+          "id": "greenhouse:8430252",
+          "title": "Software Engineer",
+          "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8430252",
+          "firstSeen": "2026-12-05"
         }
       ]
     },
@@ -7708,7 +7744,7 @@
       "url": "https://campusjobs.mlp.com/careers?location=London%2C%20United%20Kingdom&pid=755956648019&domain=mlp.com&sort_by=relevance&microsite=campus-site&triggerGoButton=false",
       "source": "generic:dom",
       "status": "ok",
-      "lastCheckedAt": "2026-12-04T06:34:32+00:00",
+      "lastCheckedAt": "2026-12-05T14:54:18+00:00",
       "totalOpen": 2,
       "knownIds": [
         "h:ea853d25a46e462b",
@@ -7735,8 +7771,8 @@
       "url": "https://www.squarepoint-capital.com/open-opportunities?lvl=Early+Careers+Opportunity&dep=86659&loc=14632%2C86972%2C14636%2C233152%2C14638%2C14637",
       "source": "generic:api",
       "status": "ok",
-      "lastCheckedAt": "2026-12-04T06:34:38+00:00",
-      "totalOpen": 134,
+      "lastCheckedAt": "2026-12-05T14:54:24+00:00",
+      "totalOpen": 133,
       "knownIds": [
         "h:4004c3ad93956e3d",
         "h:e26df8069263fb6d",
@@ -7754,7 +7790,6 @@
         "h:42b852585c93e9f1",
         "h:5c1ea4ce5a5b587f",
         "h:9fd04e840432b554",
-        "h:9b4c232454a57a32",
         "h:fe840c4e06ad01e5",
         "h:9785320f4941f7a7",
         "h:cb60df0553272f96",
@@ -7857,10 +7892,10 @@
         "h:544db4f8ce3c96ad",
         "h:a1e7b91222b0ab26",
         "h:e05602abcaae694b",
-        "h:600ceb4abf209dd7",
         "h:ec6469ae9d6c18c4",
-        "h:353c23d7918987f0",
         "h:0d6d8af14cd753b7",
+        "h:600ceb4abf209dd7",
+        "h:353c23d7918987f0",
         "h:6a01b9535de25654",
         "h:307d6f12bd1d8368",
         "h:c44cf243940d31b1",
@@ -7953,11 +7988,6 @@
           "id": "h:9fd04e840432b554",
           "title": "Assistant Controller — CLO Products",
           "url": "https://www.squarepoint-capital.com/open-opportunities?id=8119061&gh_jid=8119061"
-        },
-        {
-          "id": "h:9b4c232454a57a32",
-          "title": "Assistant Controller - Broker Dealer",
-          "url": "https://www.squarepoint-capital.com/open-opportunities?id=8119232&gh_jid=8119232"
         },
         {
           "id": "h:fe840c4e06ad01e5",
@@ -8173,6 +8203,11 @@
           "id": "h:cd7d83f5f7da47b4",
           "title": "Technology",
           "url": "https://www.squarepoint-capital.com/open-opportunities?lvl=Early+Careers+Opportunity&dep=86659&loc=14632%2C86972%2C14636%2C233152%2C14638%2C14637"
+        },
+        {
+          "id": "h:fd9718f61e9680bb",
+          "title": "Software Developer - Risk Data Pipelines",
+          "url": "https://www.squarepoint-capital.com/open-opportunities?id=271708&gh_jid=271708"
         }
       ],
       "recentItems": [
@@ -8215,8 +8250,8 @@
       "url": "https://www.qube-rt.com/careers/",
       "source": "generic:dom",
       "status": "ok",
-      "lastCheckedAt": "2026-12-04T06:34:43+00:00",
-      "totalOpen": 205,
+      "lastCheckedAt": "2026-12-05T14:54:29+00:00",
+      "totalOpen": 204,
       "knownIds": [
         "h:e9218031aba939f9",
         "h:e238d726153b9de3",
@@ -8243,7 +8278,6 @@
         "h:76b608862617a4a6",
         "h:1c204f8b24309b59",
         "h:d7cb826bce160e5c",
-        "h:305bd26df4075224",
         "h:23d89317cc096d4d",
         "h:d7977ec8f61069ac",
         "h:e7397c9d945a3449",
@@ -8253,20 +8287,20 @@
         "h:2f19ceec2efe3e0c",
         "h:fe4aad68b98b1cea",
         "h:ccfd6c694be557f2",
-        "h:542a3e53ad0b7640",
         "h:66a2a71b348bf0ce",
+        "h:542a3e53ad0b7640",
         "h:ce1b0241716fd8e2",
         "h:457fa8338294271d",
         "h:fff468f5af1ccc2b",
         "h:6315a01b94f3d929",
-        "h:5a2ab28413e80669",
-        "h:3462fb36af3d6c26",
         "h:c6331453cd21042c",
+        "h:3462fb36af3d6c26",
+        "h:5a2ab28413e80669",
         "h:33dfceb6416eff71",
         "h:0e963ab6f2bd4b34",
         "h:74b762cfedb93d53",
-        "h:1b6e4e6d17dff1c9",
         "h:f2d696d5ea8e9f00",
+        "h:1b6e4e6d17dff1c9",
         "h:11a40a620e5c849f",
         "h:4352fba96c2edcb1",
         "h:4d4cfb022a417557",
@@ -8290,8 +8324,8 @@
         "h:5e597d3380615206",
         "h:d0b42a07f417bde9",
         "h:9614f842ff0b18c9",
-        "h:c55c51deb271f9ba",
         "h:7b8291c67f73e749",
+        "h:c55c51deb271f9ba",
         "h:86688b15cc0e9188",
         "h:08b1418d171730b5",
         "h:5e3696da58dd132c",
@@ -8309,9 +8343,9 @@
         "h:fc8ab4a029c31962",
         "h:c2163669452e264c",
         "h:7a0cba1d56dc29a0",
-        "h:174dc2523bc65a35",
         "h:b9fa35f5895d323f",
         "h:832e30fcad2f27e9",
+        "h:174dc2523bc65a35",
         "h:786647f3685ccb1c",
         "h:055befc6aca74e34",
         "h:a61e7f6bef9af64d",
@@ -8319,18 +8353,18 @@
         "h:38006c154af67831",
         "h:6e688f892b9fe9e1",
         "h:77937a6b89847c9f",
-        "h:5dfd451773ef4da2",
         "h:18ceec48c8dae8d9",
+        "h:5dfd451773ef4da2",
         "h:441fc16d491985da",
         "h:6d878d0c2a9915a8",
         "h:62563175f82aba1d",
         "h:cdef492889c77252",
         "h:1fa6241717539bf9",
-        "h:94d1687c32ac97b0",
         "h:62255998e9399a87",
+        "h:94d1687c32ac97b0",
         "h:2f461f8e348784c6",
-        "h:f492c9d6ba73e77a",
         "h:72fc9092b97bffdd",
+        "h:f492c9d6ba73e77a",
         "h:e0eb879184a613e1",
         "h:442249d4f7f445a6",
         "h:053d77584c2c098e",
@@ -8347,16 +8381,16 @@
         "h:8cc1066b3a749ac6",
         "h:8684261a14e3ccd6",
         "h:4f9e5b14f800d469",
+        "h:a877daf05988d150",
         "h:579c158f1404b4fa",
         "h:31ebd16206816537",
-        "h:a877daf05988d150",
         "h:706aeb33c18c5a99",
         "h:6687617d3ab8cb82",
         "h:cac2e7bea6655d62",
         "h:6f4acbfc64111dde",
         "h:95200dacf79da940",
-        "h:943a74ddb8520cba",
         "h:a4dac8c48d96683e",
+        "h:943a74ddb8520cba",
         "h:116d737d874b5ea2",
         "h:299cab4736d87ca8",
         "h:06b0f8d19d532e02",
@@ -8377,14 +8411,14 @@
         "h:30425601119eeb54",
         "h:b402ece73b064b33",
         "h:b405ee33f7dcd9f8",
-        "h:d487cfbdd82530ff",
         "h:793e5fceedf35b06",
         "h:3dc5de2045b25d45",
+        "h:d487cfbdd82530ff",
         "h:06567a49316e4a16",
         "h:b701f262571b032e",
         "h:3221d3e8f8c7e3b8",
-        "h:9af9f6b4cba54dd1",
         "h:95034930390c34e8",
+        "h:9af9f6b4cba54dd1",
         "h:acb5a60dacec244c",
         "h:bd29db4dcfa55bb0",
         "h:f960639fa0b40f2c",
@@ -8394,20 +8428,20 @@
         "h:f3b67d4dd1bd8fec",
         "h:24ff2fb94d601aea",
         "h:5fcaaf03b93a9e7f",
-        "h:6804780550ab2c8e",
         "h:4f512bfed3d07654",
+        "h:6804780550ab2c8e",
         "h:aedece60ceaf7640",
         "h:78b3394b2a0da925",
         "h:ac77ffd9c2827587",
-        "h:6be319fd161b471c",
         "h:802032a865f4e20a",
+        "h:6be319fd161b471c",
         "h:d0198105fce634b5",
         "h:c47090ffcc2ae001",
         "h:e8ff64a0e9ad0d87",
         "h:237e57df16f40208",
         "h:81710a78490c17f2",
-        "h:303e8efc58b33a2e",
         "h:745ec1bed7d1db36",
+        "h:303e8efc58b33a2e",
         "h:c2866d89c68750f7",
         "h:57a5700031b36466",
         "h:b08e3a589ebff106",
@@ -8551,11 +8585,6 @@
           "url": "https://www.qube-rt.com/careers/job?gh_jid=8517443002"
         },
         {
-          "id": "h:305bd26df4075224",
-          "title": "Corporate Events Manager Paris View opportunity",
-          "url": "https://www.qube-rt.com/careers/job?gh_jid=8964686002"
-        },
-        {
           "id": "h:23d89317cc096d4d",
           "title": "Corvil Engineer New York View opportunity",
           "url": "https://www.qube-rt.com/careers/job?gh_jid=8363097002"
@@ -8601,14 +8630,14 @@
           "url": "https://www.qube-rt.com/careers/job?gh_jid=8815874002"
         },
         {
-          "id": "h:542a3e53ad0b7640",
-          "title": "Data Scientist Hong Kong View opportunity",
-          "url": "https://www.qube-rt.com/careers/job?gh_jid=8339642002"
-        },
-        {
           "id": "h:66a2a71b348bf0ce",
           "title": "Data Scientist Paris View opportunity",
           "url": "https://www.qube-rt.com/careers/job?gh_jid=6557776002"
+        },
+        {
+          "id": "h:542a3e53ad0b7640",
+          "title": "Data Scientist Hong Kong View opportunity",
+          "url": "https://www.qube-rt.com/careers/job?gh_jid=8339642002"
         },
         {
           "id": "h:ce1b0241716fd8e2",
@@ -8631,9 +8660,9 @@
           "url": "https://www.qube-rt.com/careers/job?gh_jid=8895028002"
         },
         {
-          "id": "h:5a2ab28413e80669",
-          "title": "Data Scientist - Market Data Hong Kong View opportunity",
-          "url": "https://www.qube-rt.com/careers/job?gh_jid=8857526002"
+          "id": "h:c6331453cd21042c",
+          "title": "Data Scientist - Market Data London View opportunity",
+          "url": "https://www.qube-rt.com/careers/job?gh_jid=8551885002"
         },
         {
           "id": "h:3462fb36af3d6c26",
@@ -8641,9 +8670,9 @@
           "url": "https://www.qube-rt.com/careers/job?gh_jid=8827514002"
         },
         {
-          "id": "h:c6331453cd21042c",
-          "title": "Data Scientist - Market Data London View opportunity",
-          "url": "https://www.qube-rt.com/careers/job?gh_jid=8551885002"
+          "id": "h:5a2ab28413e80669",
+          "title": "Data Scientist - Market Data Hong Kong View opportunity",
+          "url": "https://www.qube-rt.com/careers/job?gh_jid=8857526002"
         },
         {
           "id": "h:33dfceb6416eff71",
@@ -8661,14 +8690,14 @@
           "url": "https://www.qube-rt.com/careers/job?gh_jid=8819502002"
         },
         {
-          "id": "h:1b6e4e6d17dff1c9",
-          "title": "Data Support Specialist New York View opportunity",
-          "url": "https://www.qube-rt.com/careers/job?gh_jid=8474434002"
-        },
-        {
           "id": "h:f2d696d5ea8e9f00",
           "title": "Data Support Specialist Paris View opportunity",
           "url": "https://www.qube-rt.com/careers/job?gh_jid=7692655002"
+        },
+        {
+          "id": "h:1b6e4e6d17dff1c9",
+          "title": "Data Support Specialist New York View opportunity",
+          "url": "https://www.qube-rt.com/careers/job?gh_jid=8474434002"
         },
         {
           "id": "h:11a40a620e5c849f",
@@ -8724,6 +8753,11 @@
           "id": "h:72e8a96f84fd491e",
           "title": "Front Office Quantitative Developer – Digital Assets London View opportunity",
           "url": "https://www.qube-rt.com/careers/job?gh_jid=8088244002"
+        },
+        {
+          "id": "h:988e5495f412377d",
+          "title": "Full Stack Developer - HR Technology London View opportunity",
+          "url": "https://www.qube-rt.com/careers/job?gh_jid=8926547002"
         }
       ],
       "recentItems": [
@@ -8980,14 +9014,7 @@
           "firstSeen": "2026-11-21"
         }
       ],
-      "newItems": [
-        {
-          "id": "h:305bd26df4075224",
-          "title": "Corporate Events Manager Paris View opportunity",
-          "url": "https://www.qube-rt.com/careers/job?gh_jid=8964686002",
-          "firstSeen": "2026-12-04"
-        }
-      ]
+      "newItems": []
     },
     {
       "id": "capital-fund-management-cfm",
@@ -8995,33 +9022,33 @@
       "url": "https://jobs.cfm.com/search/?createNewAlert=false&q=&locationsearch=&optionsFacetsDD_shifttype=&optionsFacetsDD_city=&optionsFacetsDD_department=",
       "source": "generic:dom",
       "status": "ok",
-      "lastCheckedAt": "2026-12-04T06:34:49+00:00",
+      "lastCheckedAt": "2026-12-05T14:54:34+00:00",
       "totalOpen": 24,
       "knownIds": [
         "h:9f5e37dd01d70ba0",
         "h:f1c3dba29c65bf8b",
         "h:d6eca1cf25c15b93",
+        "h:7c8a36eb72254f45",
         "h:a22a9ac19bd91d2a",
         "h:7e9b5841cac5e4e5",
-        "h:95f7cb4e21d43caf",
         "h:5010190618945703",
+        "h:95f7cb4e21d43caf",
         "h:66e53d79a5bcca81",
         "h:3e8938cc7083ad8f",
-        "h:dfdaa25571557380",
         "h:eb7adc483b17fee3",
+        "h:dfdaa25571557380",
         "h:0d2448f84ef71e25",
-        "h:c76ad9758d6009d5",
         "h:3ffe28e59ff82542",
+        "h:c76ad9758d6009d5",
         "h:829876543d0b6a5d",
         "h:586b3bbc29cb1631",
         "h:3b07c7fd260d02ba",
         "h:5c8b190bd7f4e785",
         "h:a939fa4eb11f13b7",
         "h:3ee349484c47c474",
-        "h:6ffbfb6d4753e1ce",
         "h:d82aa65ae85ae8af",
-        "h:709c01878d19db62",
-        "h:7c8a36eb72254f45"
+        "h:6ffbfb6d4753e1ce",
+        "h:709c01878d19db62"
       ],
       "openItems": [
         {
@@ -9040,6 +9067,11 @@
           "url": "https://jobs.cfm.com/search/?createNewAlert=false&q=&locationsearch=&optionsFacetsDD_shifttype=&optionsFacetsDD_city=&optionsFacetsDD_department=&locale=fr_FR"
         },
         {
+          "id": "h:7c8a36eb72254f45",
+          "title": "Internship - Time Series Foundation Models for Forecasting",
+          "url": "https://jobs.cfm.com/job/Paris-Internship-Time-Series-Foundation-Models-for-Forecasting-75/1376063555/"
+        },
+        {
           "id": "h:a22a9ac19bd91d2a",
           "title": "Machine Learning Engineer",
           "url": "https://jobs.cfm.com/job/Paris-Machine-Learning-Engineer-75/1367554155/"
@@ -9050,14 +9082,14 @@
           "url": "https://jobs.cfm.com/job/Paris-Internship-Modeling-Consumer-Spending-Patterns-75/1375492055/"
         },
         {
-          "id": "h:95f7cb4e21d43caf",
-          "title": "Equity research analyst - Hardware & Semiconductors sector",
-          "url": "https://jobs.cfm.com/job/New-York-Equity-research-analyst-Hardware-&-Semiconductors-sector-NY-10001/1351839855/"
-        },
-        {
           "id": "h:5010190618945703",
           "title": "Equity research analyst - Financials sector",
           "url": "https://jobs.cfm.com/job/New-York-Equity-research-analyst-Financials-sector-NY-10001/1351840855/"
+        },
+        {
+          "id": "h:95f7cb4e21d43caf",
+          "title": "Equity research analyst - Hardware & Semiconductors sector",
+          "url": "https://jobs.cfm.com/job/New-York-Equity-research-analyst-Hardware-&-Semiconductors-sector-NY-10001/1351839855/"
         },
         {
           "id": "h:66e53d79a5bcca81",
@@ -9070,14 +9102,14 @@
           "url": "https://jobs.cfm.com/job/Paris-Machine-Learning-Researcher-75/1359709355/"
         },
         {
-          "id": "h:dfdaa25571557380",
-          "title": "Senior platform Engineer",
-          "url": "https://jobs.cfm.com/job/Paris-Senior-platform-Engineer-75/1348804655/"
-        },
-        {
           "id": "h:eb7adc483b17fee3",
           "title": "Quantitative Economics researcher",
           "url": "https://jobs.cfm.com/job/Paris-Quantitative-Economics-researcher-75/1362783855/"
+        },
+        {
+          "id": "h:dfdaa25571557380",
+          "title": "Senior platform Engineer",
+          "url": "https://jobs.cfm.com/job/Paris-Senior-platform-Engineer-75/1348804655/"
         },
         {
           "id": "h:0d2448f84ef71e25",
@@ -9085,14 +9117,14 @@
           "url": "https://jobs.cfm.com/job/Paris-Internship-Market-Data-Announcements-Tool-Redesign-&-AI-Assistance-75/1374612755/"
         },
         {
-          "id": "h:c76ad9758d6009d5",
-          "title": "Quant Specialist",
-          "url": "https://jobs.cfm.com/job/Paris-Quant-Specialist-75/1374440255/"
-        },
-        {
           "id": "h:3ffe28e59ff82542",
           "title": "Data Scientist - Fundamental Corporate Data - VP - ED",
           "url": "https://jobs.cfm.com/job/Paris-Data-Scientist-Fundamental-Corporate-Data-VP-ED-75/1374455855/"
+        },
+        {
+          "id": "h:c76ad9758d6009d5",
+          "title": "Quant Specialist",
+          "url": "https://jobs.cfm.com/job/Paris-Quant-Specialist-75/1374440255/"
         },
         {
           "id": "h:829876543d0b6a5d",
@@ -9125,24 +9157,19 @@
           "url": "https://jobs.cfm.com/job/Shanghai-Data-Engineer-Associate/1372791055/"
         },
         {
-          "id": "h:6ffbfb6d4753e1ce",
-          "title": "Internal Control & Compliance - Internship",
-          "url": "https://jobs.cfm.com/job/Paris-Internal-Control-&-Compliance-Internship/1376774755/"
-        },
-        {
           "id": "h:d82aa65ae85ae8af",
           "title": "Memory-Augmented LLMs for Financial Text - Internship",
           "url": "https://jobs.cfm.com/job/Paris-Memory-Augmented-LLMs-for-Financial-Text-Internship-75/1376766955/"
         },
         {
+          "id": "h:6ffbfb6d4753e1ce",
+          "title": "Internal Control & Compliance - Internship",
+          "url": "https://jobs.cfm.com/job/Paris-Internal-Control-&-Compliance-Internship/1376774755/"
+        },
+        {
           "id": "h:709c01878d19db62",
           "title": "Portfolio Engineering - Internship",
           "url": "https://jobs.cfm.com/job/Paris-Portfolio-Engineering-Internship-75/1372636755/"
-        },
-        {
-          "id": "h:7c8a36eb72254f45",
-          "title": "Internship - Time Series Foundation Models for Forecasting",
-          "url": "https://jobs.cfm.com/job/Paris-Internship-Time-Series-Foundation-Models-for-Forecasting-75/1376063555/"
         }
       ],
       "recentItems": [
@@ -9197,7 +9224,7 @@
       "url": "https://www.oldmissioncapital.com/careers/",
       "source": "ashby:old-mission-capital",
       "status": "ok",
-      "lastCheckedAt": "2026-12-04T06:34:56+00:00",
+      "lastCheckedAt": "2026-12-05T14:54:41+00:00",
       "totalOpen": 36,
       "knownIds": [
         "ashby:236b1766-2cd4-49ef-9949-4ea5c321bb04",
@@ -9471,7 +9498,7 @@
       "url": "https://www.genevatrading.com/careers-open-positions/",
       "source": "generic:static",
       "status": "ok",
-      "lastCheckedAt": "2026-12-04T06:34:57+00:00",
+      "lastCheckedAt": "2026-12-05T14:54:41+00:00",
       "totalOpen": 0,
       "knownIds": [],
       "openItems": [],
@@ -9484,18 +9511,12 @@
       "url": "https://apply.workable.com/tibra-capital-1",
       "source": "generic:dom",
       "status": "ok",
-      "lastCheckedAt": "2026-12-04T06:35:02+00:00",
-      "totalOpen": 2,
+      "lastCheckedAt": "2026-12-05T14:54:46+00:00",
+      "totalOpen": 1,
       "knownIds": [
-        "h:217d7d89c38c1f91",
         "h:58c15afa30d9ec66"
       ],
       "openItems": [
-        {
-          "id": "h:217d7d89c38c1f91",
-          "title": "Help SVGs not supported by this browser.",
-          "url": "https://jobseekers.workable.com/hc/en"
-        },
         {
           "id": "h:58c15afa30d9ec66",
           "title": "Workable",
